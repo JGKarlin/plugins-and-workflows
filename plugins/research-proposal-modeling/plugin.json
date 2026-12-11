@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "research-proposal-modeling",
+  "version": "1.0.0",
+  "description": "Guided graduate research proposal modeling for humanities and social sciences, with scholarly source verification and section-by-section approval.",
+  "author": {
+    "name": "Jason G. Karlin"
+  },
+  "keywords": [
+    "academic-research",
+    "research-design",
+    "thesis",
+    "dissertation",
+    "literature-review"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Research Proposal Modeling",
+        "shortDescription": "Develop and review a graduate research proposal",
+        "longDescription": "Designed by Jason G. Karlin. Clarify a research focus, verify scholarly evidence, model nine proposal sections, and plan thesis or dissertation chapters.",
+        "developerName": "Jason G. Karlin",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Help me develop my Master's thesis or doctoral dissertation proposal. Begin by clarifying my research focus."
+        ]
+      }
+    }
+  }
+}
