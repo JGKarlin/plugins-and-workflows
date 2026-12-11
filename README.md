@@ -1,20 +1,20 @@
 # Academic Plugins and Workflows
 
-**Jason G. Karlin · Research design in the humanities and social sciences**
+**Jason G. Karlin · Academic research design and writing in the humanities and social sciences**
 
-Two complementary academic workflows help researchers make informed design decisions, verify evidence, and develop research instruments and proposals. Use either independently or use Research Proposal Modeling to establish the research design before developing a questionnaire with Survey Designer.
+Three complementary academic tools support research design, evidence verification, questionnaire development, and thesis writing. Use Research Proposal Modeling to establish a research design, Survey Designer to develop an instrument, and ITASIA Style Guidelines to check thesis formatting and academic conventions. Each tool can also be used independently.
 
-## Choose a workflow
+## Choose an academic tool
 
-| | Survey Designer | Research Proposal Modeling |
+| Tool | Purpose | Plugin and standalone instructions |
 | --- | --- | --- |
-| Purpose | Design, review and export an academic questionnaire | Develop a Master's thesis or doctoral dissertation proposal |
-| Process | Research objectives, measurement, question design, review, pilot planning and export | Scope, title, scholarly search, nine reviewed sections and chapter outline |
-| Installable plugin | [Survey Designer](plugins/survey-designer/) | [Research Proposal Modeling](plugins/research-proposal-modeling/) |
-| Regular ChatGPT | [Download guide](https://github.com/JGKarlin/plugins-and-workflows/releases/download/survey-designer-chatgpt-v1.0.0/Survey-Designer-ChatGPT.txt) | [Download guide](https://raw.githubusercontent.com/JGKarlin/plugins-and-workflows/main/workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) |
-| Detailed instructions | [Survey Designer guide](docs/survey-designer.md) | [Research Proposal Modeling guide](workflows/research-proposal-modeling/README.md) |
+| **Survey Designer** | Design, review and export academic questionnaires | [Plugin](plugins/survey-designer/) · [Guide](docs/survey-designer.md) · [ChatGPT edition](students/survey-designer/README.md) |
+| **Research Proposal Modeling** | Develop Master's and doctoral research proposals, verify scholarship and plan chapters | [Plugin](plugins/research-proposal-modeling/) · [Guide and ChatGPT edition](workflows/research-proposal-modeling/README.md) |
+| **ITASIA Style Guidelines** | Check thesis formatting, Chicago citations, foreign-language conventions, research ethics and AI-use requirements | [Plugin, guide and reference digest](plugins/itasia-style-guidelines/README.md) |
 
-## Install both plugins from the same marketplace
+## Install plugins from the same marketplace
+
+<a id="install-both-plugins-from-the-same-marketplace"></a>
 
 Use this method if your ChatGPT or Codex client supports adding GitHub plugin marketplaces.
 
@@ -30,7 +30,7 @@ Open **Customize → Plugins**, select **Add** in the upper-right corner, then *
 | Git ref | `main` |
 | Sparse paths | Leave empty |
 
-Select **Add marketplace**. In the marketplace named **Jason Karlin's Plugins and Workflows**, install **Survey Designer** and/or **Research Proposal Modeling**. Enable the desired plugin and start a new chat. If the marketplace is already registered, refresh it to discover the second plugin.
+Select **Add marketplace**. In the marketplace named **Jason Karlin's Plugins and Workflows**, install **Survey Designer**, **Research Proposal Modeling**, and/or **ITASIA Style Guidelines**. Enable the desired plugin and start a new chat. If the marketplace is already registered, refresh it to discover newly added plugins.
 
 For Research Proposal Modeling, also install **SciSpace** and **Consensus** separately from the Plugins directory. These are academic research services, not components bundled with this marketplace.
 
@@ -52,13 +52,14 @@ Open each listing, select **Install plugin**, and complete connection prompts. R
 codex plugin marketplace add JGKarlin/plugins-and-workflows
 codex plugin add survey-designer@jgkarlin-workflows
 codex plugin add research-proposal-modeling@jgkarlin-workflows
+codex plugin add itasia-style-guidelines@jgkarlin-workflows
 ```
 
-For an existing marketplace, use `codex plugin marketplace upgrade jgkarlin-workflows` first. Marketplace availability depends on the client. The second plugin has been packaged following the existing repository convention but has not been tested in a live installation.
+For an existing marketplace, use `codex plugin marketplace upgrade jgkarlin-workflows` first. Marketplace availability depends on the client. Research Proposal Modeling and ITASIA Style Guidelines follow the existing repository packaging convention; live client installation has not yet been tested.
 
-## Use either workflow in regular ChatGPT (no marketplace required)
+## Use the tools in regular ChatGPT (no marketplace required)
 
-Download the corresponding plain-text guide from the comparison table, attach it in a new chat, and ask ChatGPT to follow it. You can also paste the complete guide into the conversation. Keep working in the same conversation. Users of an instructor-configured shared Project should follow that Project's directions; never upload confidential or identifying participant information.
+Download the corresponding guide or reference digest from the comparison table, attach it in a new chat, and ask ChatGPT to follow it. You can also paste the complete guide into the conversation. Keep working in the same conversation. Users of an instructor-configured shared Project should follow that Project's directions; never upload confidential or identifying participant information.
 
 ### Survey Designer
 
@@ -76,9 +77,17 @@ Approve the focus, title and search terms before drafting. The workflow develops
 
 [Full instructions](workflows/research-proposal-modeling/README.md) · [Standalone instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt)
 
+### ITASIA Style Guidelines
+
+> Answer my question using the ITASIA Style Guidelines for Thesis Writing. Check this citation or formatting example against the applicable rule.
+
+Consult the March 23, 2026 ITASIA guidelines for Master's and doctoral thesis formatting, Chicago 17th-edition documentation, romanization, research ethics, copyright and permitted AI assistance. The plugin includes a source-derived reference digest with page references and a link to the official PDF. It does not require SciSpace or Consensus.
+
+[Full instructions and reference digest](plugins/itasia-style-guidelines/README.md)
+
 ## Research integrity and limitations
 
-These workflows support research-design modeling, not automated submission-ready scholarship. Verify citations, evidence, methodological decisions and ethics requirements independently. Follow institutional AI-use rules. Survey validation scripts check structure, not methodological validity; proposal modeling does not guarantee source access or scholarly accuracy. Neither plugin automatically installs external services.
+These workflows support research-design modeling, not automated submission-ready scholarship. Verify citations, evidence, methodological decisions and ethics requirements independently. Follow institutional AI-use rules. Survey validation scripts check structure, not methodological validity; proposal modeling does not guarantee source access or scholarly accuracy. None of the plugins automatically installs external services.
 
 ## Repository structure
 
@@ -86,6 +95,7 @@ These workflows support research-design modeling, not automated submission-ready
 .agents/plugins/marketplace.json          Shared marketplace catalog
 plugins/survey-designer/                  Survey Designer plugin
 plugins/research-proposal-modeling/       Research Proposal Modeling plugin
+plugins/itasia-style-guidelines/          ITASIA Style Guidelines plugin
 students/survey-designer/                 Standalone Survey Designer guide
 workflows/research-proposal-modeling/     Standalone proposal guide
 docs/                                    Detailed documentation and test reports

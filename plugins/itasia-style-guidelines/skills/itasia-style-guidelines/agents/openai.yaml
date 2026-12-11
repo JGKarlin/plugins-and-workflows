@@ -1,0 +1,4 @@
+interface:
+  display_name: "ITASIA Style Guidelines"
+  short_description: "Check thesis formatting and Chicago citations"
+  default_prompt: "Use $itasia-style-guidelines to answer my thesis style or citation question."
