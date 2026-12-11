@@ -38,11 +38,11 @@ For Research Proposal Modeling, also install **SciSpace** and **Consensus** sepa
 
 Open Customize and choose Plugins.
 
-[![Customize sidebar: Plugins circled in red](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg)](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg)
+<a href="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg"><img src="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg" alt="Customize sidebar: Plugins circled in red" width="540"></a>
 
 Find both plugins in Education or search for them by name.
 
-[![SciSpace and Consensus circled in the Education plugin directory](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg)](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg)
+<a href="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg"><img src="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg" alt="SciSpace and Consensus circled in the Education plugin directory" width="540"></a>
 
 Open each listing, select **Install plugin**, and complete connection prompts. Research Proposal Modeling uses both services together with web search to locate and cross-check scholarship for the literature review and bibliography. Account limits and source access vary; verify original scholarship independently.
 
