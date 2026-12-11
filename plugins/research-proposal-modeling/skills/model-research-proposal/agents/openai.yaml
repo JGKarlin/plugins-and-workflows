@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model a Research Proposal"
+  short_description: "Develop a graduate research proposal one section at a time"
+  default_prompt: "Use $model-research-proposal to help me define my research focus and develop my graduate proposal."
