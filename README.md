@@ -6,6 +6,17 @@ A place for sharing academic workflows/plugins/skills. This collection brings to
 
 **For students using regular ChatGPT:** [Download the single-file ChatGPT edition](https://github.com/JGKarlin/plugins-and-workflows/releases/download/survey-designer-chatgpt-v1.0.0/Survey-Designer-ChatGPT.txt). Upload it to a chat and follow the [student instructions](#use-in-a-regular-chatgpt-chat-students). No Codex installation is required.
 
+## Academic research-design collection
+
+This repository currently shares two complementary workflows for humanities and social-science researchers.
+
+| Workflow | Research-design purpose | How to use |
+| --- | --- | --- |
+| **[Survey Designer](plugins/survey-designer/)** | Construct and validate questionnaires, connect concepts to measures, review response logic, and export survey instruments. | [Regular ChatGPT guide](students/survey-designer/README.md) · [Codex plugin](plugins/survey-designer/) |
+| **[Research Proposal Modeling](workflows/research-proposal-modeling/)** | Develop an evidence-based Master's or doctoral proposal, one approved section at a time, followed by an annotated chapter outline. | [ChatGPT guide and instructions](workflows/research-proposal-modeling/README.md) |
+
+Survey Designer is distributed as an installable Codex plugin and a ChatGPT instruction file. Research Proposal Modeling is currently distributed as a standalone ChatGPT instruction workflow, not an installable plugin. Both support research-design modeling rather than replacing scholarly judgment, evidence verification, or institutional ethics procedures.
+
 ## Survey Designer
 
 Survey Designer was designed by Jason G. Karlin for survey design in academic research and for research design modeling. It helps researchers and students turn a topic, research question, set of hypotheses or existing draft into a coherent questionnaire and a plan for interpreting the responses.
@@ -144,6 +155,7 @@ Structural validation does not establish sound wording, valid sampling, scale re
 .agents/plugins/marketplace.json   Plugin catalog
 plugins/survey-designer/           Plugin manifest, skills, references and scripts
 students/survey-designer/          Single-file guide for ordinary ChatGPT chats
+workflows/research-proposal-modeling/  Standalone ChatGPT proposal-design workflow
 tests/                            Repeatable package and script checks
 docs/                             Workflow test results
 ```
