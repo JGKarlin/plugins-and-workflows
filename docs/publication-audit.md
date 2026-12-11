@@ -6,7 +6,9 @@ The intended distribution is one user-added GitHub marketplace, `JGKarlin/plugin
 
 All three entries resolve to supported portable Agent Plugins packages with root plugin.json files and skills/ directories. All three manifests passed validation against the canonical Agent Plugins 1.0.0 schema. Catalog names, paths, and skill reference paths were checked. The two new plugin ZIPs passed archive integrity checks. All nine existing repository tests passed.
 
-Actual installation through the requested user-added marketplace remains unverified. The inspected ChatGPT web directory, in both ChatGPT and Codex modes, offered Create plugin, Upload plugin archive, and Add custom MCP server; it did not expose Add plugin marketplace. This observation does not establish a packaging or synchronization failure. No marketplace import or sync report was obtained.
+The installed client's marketplace registry already contained `jgkarlin-workflows`, sourced from `https://github.com/JGKarlin/plugins-and-workflows.git`. Its catalog listed all three packages, but only Survey Designer was installed. Refreshed this existing marketplace successfully with no reported errors, fetching commit `59c718ff59074baa3ae5fbe2edc3301ff9d21fa3`. Reinstalled Survey Designer and installed the two additional plugins through the supported client plugin commands. A separate readback reported all three as installed and enabled: Survey Designer 1.0.1, Research Proposal Modeling 1.0.0, and ITASIA Style Guidelines 1.0.0. Their installed manifests and four skill files were present.
+
+This verifies actual local client installation, not browser-directory visibility. After installation, the ChatGPT web directory was checked again; it still showed the converted style plugin, without Survey Designer or Research Proposal Modeling or a marketplace source selector. The inspected web Add menu offered Create plugin, Upload plugin archive, and Add custom MCP server. No browser marketplace import or sync report was obtained. Computer Use refused access to the native app, so its graphical Plugins screen could not be inspected in this session.
 
 ## Existing converted style plugin
 
@@ -20,4 +22,4 @@ The style digest was compared with the official March 23, 2026 document at https
 
 ## Remaining checks
 
-Verify the user-added marketplace's actual refresh and installation controls, resolve any reported errors, and test all three installations. Repository contents and releases alone do not prove installation works. Do not substitute public submission for this workflow.
+Verify graphical directory visibility and usage in a fresh chat. All three packages are installed and enabled in the local client; browser directory visibility remains unresolved. Do not substitute public submission for this workflow.

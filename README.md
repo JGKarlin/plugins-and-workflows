@@ -55,7 +55,7 @@ codex plugin add research-proposal-modeling@jgkarlin-workflows
 codex plugin add itasia-style-guidelines@jgkarlin-workflows
 ```
 
-For an existing marketplace, use `codex plugin marketplace upgrade jgkarlin-workflows` first. Marketplace availability depends on the client. Research Proposal Modeling and ITASIA Style Guidelines follow the existing repository packaging convention; live client installation has not yet been tested.
+For an existing marketplace, use `codex plugin marketplace upgrade jgkarlin-workflows` first. On December 11, 2026, the local client marketplace was refreshed and all three plugins were installed successfully; a separate registry readback confirmed they were installed and enabled. Graphical directory visibility and browser installation remain unverified. See the [installation audit](docs/publication-audit.md) for the checks and their limits.
 
 ## Use the tools in regular ChatGPT (no marketplace required)
 
