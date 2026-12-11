@@ -18,7 +18,7 @@ The ITASIA course website illustrates these steps with two annotated screenshots
 
 ## For students using an instructor's shared Project
 
-If your instructor provides a configured ChatGPT Project, use its link rather than uploading the standalone guide. Start your own chat in that Project, identify yourself as instructed, and provide your degree level and research abstract or topic. Approve the research focus, then the title and 3–5 academic search terms. Open the chat's three-dot menu, choose **Rename**, and give the chat a recognizable name (your name if required by your instructor). Review each of the nine sections before authorizing the next; the chapter outline follows the ninth section. Save the approved draft in Word and follow the current course submission instructions.
+If your instructor provides a configured ChatGPT Project, use its link rather than uploading the standalone guide. Start your own chat in that Project, identify yourself as instructed, and provide your degree level and research abstract or topic. Approve the research focus, then the title and 3–5 academic search terms. Open the chat's three-dot menu, choose **Rename**, and give the chat a recognizable name (your name if required by your instructor). Review each of the nine sections before authorizing the next; the chapter outline follows the ninth section. Save a local copy of the approved draft.
 
 Other members of a shared Project may see its chats and files. Do not enter identifying participant details or confidential research material. For independent work, use the standalone guide below in a private chat or a personal, unshared Project; confirm with your instructor before substituting that route for a required class assignment.
 
@@ -34,6 +34,6 @@ Web search helps verify scholarship. The two installed academic plugins, Consens
 
 ## Research integrity
 
-This public edition excludes course-only deadlines and teaching materials. It adapts a research-proposal modeling sequence developed for graduate instruction; it is **not** a substitute for a graduate program's style guide, assignment rules, or ethics review. Users should not submit AI-generated thesis prose as their own work, disclose confidential research data, or treat AI-generated citations as verified. Final scholarship remains the researcher's responsibility.
+This public edition is intended for general academic research design. It adapts a research-proposal modeling sequence developed for graduate instruction; it is **not** a substitute for a graduate program's style guide, assignment rules, or ethics review. Users should not submit AI-generated thesis prose as their own work, disclose confidential research data, or treat AI-generated citations as verified. Final scholarship remains the researcher's responsibility.
 
 The guide is plain text and does not install a Codex plugin or connect third-party apps automatically. The [Survey Designer](../../plugins/survey-designer/) is a complementary instrument-design plugin in this repository.
