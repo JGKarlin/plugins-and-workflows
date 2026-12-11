@@ -4,6 +4,8 @@ A guided ChatGPT workflow for Master's thesis and doctoral dissertation **resear
 
 The workflow takes a researcher from a tentative topic through a defensible research focus, searchable title, verified academic literature, research questions, hypotheses or interpretive propositions, methodology, significance, ethics, limitations, bibliography, and an annotated thesis chapter plan.
 
+[Return to the consolidated marketplace installation guide](../../README.md#install-both-plugins-from-the-same-marketplace)
+
 ## Before you start: install the academic research plugins
 
 Sign in to ChatGPT. A free account is sufficient to begin, subject to account-specific plugin access and usage limits.
@@ -46,4 +48,4 @@ Web search helps verify scholarship. The two installed academic plugins, Consens
 
 This public edition is intended for general academic research design. It adapts a research-proposal modeling sequence developed for graduate instruction; it is **not** a substitute for a graduate program's style guide, assignment rules, or ethics review. Users should not submit AI-generated thesis prose as their own work, disclose confidential research data, or treat AI-generated citations as verified. Final scholarship remains the researcher's responsibility.
 
-The guide is plain text and does not install a Codex plugin or connect third-party apps automatically. The [Survey Designer](../../plugins/survey-designer/) is a complementary instrument-design plugin in this repository.
+The standalone guide is plain text. The [installable Research Proposal Modeling plugin](../../plugins/research-proposal-modeling/) is also available through the shared marketplace. Neither method connects third-party apps automatically. The [Survey Designer](../../plugins/survey-designer/) is a complementary instrument-design plugin in this repository.
