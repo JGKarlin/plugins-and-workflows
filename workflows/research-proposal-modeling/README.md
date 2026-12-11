@@ -4,10 +4,8 @@ A guided workflow for Master's thesis and doctoral dissertation **research-desig
 
 The workflow takes a researcher from a tentative topic through a defensible research focus, searchable title, verified academic literature, research questions, hypotheses or interpretive propositions, methodology, significance, ethics, limitations, bibliography, and an annotated thesis chapter plan.
 
-- **Open the ChatGPT Project.** Sign in, join if prompted, and start a chat. The workflow is built in. [Open Research Proposal Modeling](https://chatgpt.com/g/g-p-6b14fb7645c481918ea6598757893e86-research-proposal-modeling/project)
+- **Use the standalone workflow in ChatGPT.** Open a new chat and send the workflow link with your research topic. [ChatGPT instructions](#use-in-regular-chatgpt)
 - **Install the marketplace plugin.** The **Research Proposal Modeling** plugin contains the `model-research-proposal` skill. Install it once and select the skill when you want to start a proposal. [Installation steps](#install-the-marketplace-plugin)
-
-Project members can see its chats and files. For private work, use the [standalone workflow in a regular chat](#use-in-regular-chatgpt).
 
 ## Use in regular ChatGPT
 

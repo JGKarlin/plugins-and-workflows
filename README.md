@@ -9,10 +9,8 @@ Three complementary academic tools support research design, evidence verificatio
 | Tool | Use it to | Guide and installation | Use in ChatGPT on the web |
 | --- | --- | --- | --- |
 | <img src="docs/images/survey-designer.svg" width="24" height="24" alt=""> **Survey Designer** | Design, review, and export an academic questionnaire | [Survey Designer guide](docs/survey-designer.md) | [Survey Designer instruction file](students/survey-designer/Survey-Designer-ChatGPT.txt) |
-| <img src="plugins/research-proposal-modeling/assets/icon.svg" width="24" height="24" alt=""> **Research Proposal Modeling** | Develop a graduate research proposal, verify scholarship, and outline chapters | [Workflow guide](workflows/research-proposal-modeling/README.md) · [Install the marketplace plugin](workflows/research-proposal-modeling/README.md#install-the-marketplace-plugin) | [Open the Research Proposal Modeling ChatGPT Project](https://chatgpt.com/g/g-p-6b14fb7645c481918ea6598757893e86-research-proposal-modeling/project) |
+| <img src="plugins/research-proposal-modeling/assets/icon.svg" width="24" height="24" alt=""> **Research Proposal Modeling** | Develop a graduate research proposal, verify scholarship, and outline chapters | [Workflow guide](workflows/research-proposal-modeling/README.md) · [Install the marketplace plugin](workflows/research-proposal-modeling/README.md#install-the-marketplace-plugin) | [Use the standalone workflow](workflows/research-proposal-modeling/README.md#use-in-regular-chatgpt) |
 | <img src="plugins/itasia-style-guidelines/assets/icon.svg" width="24" height="24" alt=""> **ITASIA Style Guidelines** | Check thesis formatting, Chicago citations, romanization, research ethics, and AI use | [ITASIA Style Guidelines guide](plugins/itasia-style-guidelines/README.md) | [Open the ITASIA Style Guidelines ChatGPT Project](https://chatgpt.com/g/g-p-6b1b92a3b65c8191a3e1ee1919bd294e-itasia-style-guidelines/project) |
-
-Both ChatGPT Projects have their workflows built in. Sign in, join if prompted, and start a chat. There’s nothing to install to get started.
 
 [Install the plugins in the desktop app](#install-plugins-from-the-same-marketplace) · [Start using a plugin](#start-using-a-plugin) · [Use the workflows in a browser](#use-the-workflows-in-chatgpt-on-the-web)
 
@@ -89,7 +87,7 @@ Survey Designer connects research objectives and hypotheses to measures, questio
 
 ### Research Proposal Modeling
 
-- **Open the ChatGPT Project.** Sign in, join if prompted, and start your own chat. The workflow is built in, so there’s nothing to install. [Open Research Proposal Modeling](https://chatgpt.com/g/g-p-6b14fb7645c481918ea6598757893e86-research-proposal-modeling/project)
+- **Use the standalone workflow in ChatGPT.** Send the [direct GitHub workflow link](https://raw.githubusercontent.com/JGKarlin/plugins-and-workflows/main/workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) in a new chat and ask ChatGPT to read and follow it. If the link cannot be opened, attach or paste the [standalone instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt).
 - **Install the marketplace plugin.** Add `JGKarlin/plugins-and-workflows` in ChatGPT desktop, Codex, or Claude on the web and install **Research Proposal Modeling**. The plugin contains the `model-research-proposal` skill. Select it in a new chat to start. [Installation steps](workflows/research-proposal-modeling/README.md#install-the-marketplace-plugin)
 
 1. Say whether you’re preparing a Master’s thesis or a doctoral dissertation, and paste a short topic description or abstract.
@@ -97,8 +95,6 @@ Survey Designer connects research objectives and hypotheses to measures, questio
 3. Review and approve one section at a time. The workflow covers nine sections, from the introduction and literature review through the bibliography, and adds an annotated chapter outline at the end.
 
 Connect SciSpace and Consensus separately when available to help verify sources for the literature review and bibliography. Follow the [connection steps above](#connect-scispace-and-consensus-for-research-proposal-modeling).
-
-The shared ChatGPT Project includes ITASIA 201 course materials and assignment directions. Other Project members can see its chats and files. For private work, send the [direct GitHub workflow link](https://raw.githubusercontent.com/JGKarlin/plugins-and-workflows/main/workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) in a new regular ChatGPT chat and ask ChatGPT to read and follow it. If the link cannot be opened, attach or paste the [standalone instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt).
 
 [Full instructions](workflows/research-proposal-modeling/README.md) · [Install in Claude](workflows/research-proposal-modeling/README.md#install-in-claude) · [Release downloads](https://github.com/JGKarlin/plugins-and-workflows/releases/tag/research-proposal-modeling-v1.0.0)
 
