@@ -6,11 +6,13 @@ Three complementary academic tools support research design, evidence verificatio
 
 ## Choose an academic tool
 
-| Tool | Use it to | Guide | Standalone instructions for ChatGPT web |
+| Tool | Use it to | Guide | Use in ChatGPT on the web |
 | --- | --- | --- | --- |
 | **Survey Designer** | Design, review, and export an academic questionnaire | [Survey Designer guide](docs/survey-designer.md) | [Survey Designer instruction file](students/survey-designer/Survey-Designer-ChatGPT.txt) |
 | **Research Proposal Modeling** | Develop a graduate research proposal, verify scholarship, and outline chapters | [Research Proposal Modeling guide](workflows/research-proposal-modeling/README.md) | [Research Proposal Modeling instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) |
-| **ITASIA Style Guidelines** | Check thesis formatting, Chicago citations, romanization, research ethics, and AI use | [ITASIA Style Guidelines guide](plugins/itasia-style-guidelines/README.md) | [ITASIA Style Guidelines instruction file](workflows/itasia-style-guidelines/ITASIA-Style-Guidelines-ChatGPT.txt) · [Open converted plugin in ChatGPT](https://chatgpt.com/plugins/plugin_54816cb7250081918d068168aa98d4d7) (access varies) |
+| **ITASIA Style Guidelines** | Check thesis formatting, Chicago citations, romanization, research ethics, and AI use | [ITASIA Style Guidelines guide](plugins/itasia-style-guidelines/README.md) | [Open the ITASIA Style Guidelines ChatGPT Project](https://chatgpt.com/g/g-p-6b1b92a3b65c8191a3e1ee1919bd294e-itasia-style-guidelines/project) |
+
+**ITASIA students:** Open the ChatGPT Project linked above and start a chat. There’s nothing to install.
 
 [Install the plugins in the desktop app](#install-plugins-from-the-same-marketplace) · [Start using a plugin](#start-using-a-plugin) · [Use the workflows in a browser](#use-the-workflows-in-chatgpt-on-the-web)
 
@@ -77,9 +79,7 @@ For an existing marketplace, run `codex plugin marketplace upgrade jgkarlin-work
 
 <a id="use-the-tools-in-regular-chatgpt-no-marketplace-required"></a>
 
-Open the standalone instruction file for your workflow from the table above. Download it and attach it to a new ChatGPT chat, or paste its full contents. Ask ChatGPT to **follow the attached instructions**, then add your starter prompt. Continue in that chat so your decisions carry forward.
-
-The direct ChatGPT link for ITASIA opens the version converted from the original Custom GPT. Access has been confirmed in the owner’s account. If the listing is unavailable to you, use the standalone instruction file above.
+For Survey Designer and Research Proposal Modeling, download the standalone instruction file from the table above and attach it to a new chat, or paste its full contents. Ask ChatGPT to follow the instructions, then add your starter prompt. Continue in that chat so your decisions carry forward.
 
 ### Survey Designer
 
@@ -95,7 +95,9 @@ The workflow develops the introduction, literature review, research questions, h
 
 ### ITASIA Style Guidelines
 
-Consult the March 23, 2026 ITASIA guidelines for Master's and doctoral thesis formatting, Chicago 17th-edition documentation, romanization, research ethics, copyright and permitted AI assistance. The plugin includes a source-derived reference digest with page references and a link to the official PDF. It does not require SciSpace or Consensus.
+Open the [ITASIA Style Guidelines ChatGPT Project](https://chatgpt.com/g/g-p-6b1b92a3b65c8191a3e1ee1919bd294e-itasia-style-guidelines/project), sign in to ChatGPT if prompted, and start a chat in the Project. The guidelines are built in. There’s nothing to install. The Project replaces the old ITASIA Style Guidelines Custom GPT.
+
+Ask the Project to check a citation or bibliography entry against Chicago style (17th edition), or check your thesis formatting against the March 23, 2026 ITASIA guidelines. The Project also covers romanization, research ethics, copyright, and permitted AI use.
 
 [Full instructions and reference digest](plugins/itasia-style-guidelines/README.md) · [Standalone ChatGPT edition](workflows/itasia-style-guidelines/ITASIA-Style-Guidelines-ChatGPT.txt) · [Release downloads](https://github.com/JGKarlin/plugins-and-workflows/releases/tag/itasia-style-guidelines-v1.0.0)
 
