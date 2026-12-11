@@ -12,7 +12,7 @@ Three complementary academic tools support research design, evidence verificatio
 | **Research Proposal Modeling** | Develop a graduate research proposal, verify scholarship, and outline chapters | [Research Proposal Modeling guide](workflows/research-proposal-modeling/README.md) | [Research Proposal Modeling instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) |
 | **ITASIA Style Guidelines** | Check thesis formatting, Chicago citations, romanization, research ethics, and AI use | [ITASIA Style Guidelines guide](plugins/itasia-style-guidelines/README.md) | [Open the ITASIA Style Guidelines ChatGPT Project](https://chatgpt.com/g/g-p-6b1b92a3b65c8191a3e1ee1919bd294e-itasia-style-guidelines/project) |
 
-**ITASIA students:** Open the ChatGPT Project linked above and start a chat. There’s nothing to install.
+**ITASIA students** can open the ChatGPT Project linked above, join if prompted, and start a chat. There’s nothing to install.
 
 [Install the plugins in the desktop app](#install-plugins-from-the-same-marketplace) · [Start using a plugin](#start-using-a-plugin) · [Use the workflows in a browser](#use-the-workflows-in-chatgpt-on-the-web)
 
@@ -33,7 +33,7 @@ Three complementary academic tools support research design, evidence verificatio
    | Git ref | `main` |
    | Sparse paths | Leave empty |
 
-3. Open **Browse directory** and choose **Jason Karlin's Plugins and Workflows**. Open each plugin you want and select **Install**, or use the **+** next to its name. Return to the Plugins manager to check that the installed plugins are enabled.
+3. Open **Browse directory** and choose **Jason Karlin's Plugins and Workflows**. Open each plugin you want and select **Install**, or use the **+** next to its name. Return to the Plugins manager to check that the installed plugins are enabled. If the marketplace is missing from the directory, restart the desktop app and reopen the directory from **Work** or **Codex**.
 
 If you already added the repo, use the **Marketplace** tab in the desktop Plugins manager to refresh the source, then reopen its listing in the directory. All three plugins use the same marketplace.
 
@@ -41,13 +41,13 @@ These instructions use the desktop app’s GitHub marketplace. ChatGPT on the we
 
 ## Start using a plugin
 
-In the desktop app, start a new chat after installation. Type `@` and the plugin name, then select the plugin or its skill from the suggestions. Use one of the prompts below. You can use the same prompts with the standalone instruction files in a browser.
+In the desktop app, start a new **Work** chat after installation. Type `@` and select the skill from the suggestions. In **Codex**, select the skill from the skill picker. You can also use the prompts below with the standalone instruction files in a browser.
 
-| Plugin | Try this in your first chat |
-| --- | --- |
-| **Survey Designer** | “Help me design an academic survey about [topic] for [population]. Begin with the most important design question.” You can also bring a draft questionnaire for review. Review the complete instrument before choosing an export format. |
-| **Research Proposal Modeling** | “I’m preparing a Master’s thesis or doctoral dissertation on [topic]. Help me define the research focus before drafting.” Approve the focus, title, and search terms first. Review each of the nine sections before moving on to the chapter outline. |
-| **ITASIA Style Guidelines** | “Check this citation against ITASIA’s Chicago 17 author-date rules and explain any corrections.” You can also ask about notes and bibliography, page layout, romanization, or the program’s AI-use rules. |
+| Plugin | Skill | Try this in your first chat |
+| --- | --- | --- |
+| **Survey Designer** | `design-survey` (use `export-survey` after review) | “Help me design an academic survey about [topic] for [population]. Begin with the most important design question.” You can also bring a draft questionnaire for review. Review the complete instrument before choosing an export format. |
+| **Research Proposal Modeling** | `model-research-proposal` | “I’m preparing a Master’s thesis or doctoral dissertation on [topic]. Help me define the research focus before drafting.” Approve the focus, title, and search terms first. Review each of the nine sections before moving on to the chapter outline. |
+| **ITASIA Style Guidelines** | `itasia-style-guidelines` | “Check this citation against ITASIA’s Chicago 17 author-date rules and explain any corrections.” You can also ask about notes and bibliography, page layout, romanization, or the program’s AI-use rules. |
 
 ### Connect SciSpace and Consensus for Research Proposal Modeling
 
@@ -95,11 +95,13 @@ The workflow develops the introduction, literature review, research questions, h
 
 ### ITASIA Style Guidelines
 
-Open the [ITASIA Style Guidelines ChatGPT Project](https://chatgpt.com/g/g-p-6b1b92a3b65c8191a3e1ee1919bd294e-itasia-style-guidelines/project), sign in to ChatGPT if prompted, and start a chat in the Project. The guidelines are built in. There’s nothing to install. The Project replaces the old ITASIA Style Guidelines Custom GPT.
+Open the [ITASIA Style Guidelines ChatGPT Project](https://chatgpt.com/g/g-p-6b1b92a3b65c8191a3e1ee1919bd294e-itasia-style-guidelines/project), sign in to ChatGPT, and join the Project if prompted. Start a chat in the Project. The guidelines are built in. There’s nothing to install. The Project replaces the old ITASIA Style Guidelines Custom GPT.
 
 Ask the Project to check a citation or bibliography entry against Chicago style (17th edition), or check your thesis formatting against the March 23, 2026 ITASIA guidelines. The Project also covers romanization, research ethics, copyright, and permitted AI use.
 
-[Full instructions and reference digest](plugins/itasia-style-guidelines/README.md) · [Standalone ChatGPT edition](workflows/itasia-style-guidelines/ITASIA-Style-Guidelines-ChatGPT.txt) · [Release downloads](https://github.com/JGKarlin/plugins-and-workflows/releases/tag/itasia-style-guidelines-v1.0.0)
+Other Project members can see its chats and files. For private work, attach the [standalone instruction file](workflows/itasia-style-guidelines/ITASIA-Style-Guidelines-ChatGPT.txt) to a new chat outside the Project.
+
+[Full instructions and reference digest](plugins/itasia-style-guidelines/README.md) · [Release downloads](https://github.com/JGKarlin/plugins-and-workflows/releases/tag/itasia-style-guidelines-v1.0.0)
 
 ## Research integrity and limitations
 
