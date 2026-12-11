@@ -17,7 +17,10 @@
     "com.openai": {
       "interface": {
         "displayName": "ITASIA Style Guidelines",
-        "shortDescription": "ITASIA thesis formatting and Chicago citation guidance",
+        "shortDescription": "ITASIA thesis style guidance",
+        "websiteURL": "https://github.com/JGKarlin/plugins-and-workflows",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
         "longDescription": "Answers questions about ITASIA thesis and dissertation formatting, Chicago documentation, foreign-language sources, research ethics, copyright, and permitted AI use. Based on the March 23, 2026 guidelines.",
         "developerName": "Jason G. Karlin",
         "category": "Productivity",

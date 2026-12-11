@@ -17,7 +17,10 @@
     "com.openai": {
       "interface": {
         "displayName": "Research Proposal Modeling",
-        "shortDescription": "Develop and review a graduate research proposal",
+        "shortDescription": "Graduate proposal design",
+        "websiteURL": "https://github.com/JGKarlin/plugins-and-workflows",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
         "longDescription": "Designed by Jason G. Karlin. Clarify a research focus, verify scholarly evidence, model nine proposal sections, and plan thesis or dissertation chapters.",
         "developerName": "Jason G. Karlin",
         "category": "Productivity",
