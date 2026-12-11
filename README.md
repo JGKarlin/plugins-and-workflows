@@ -8,17 +8,15 @@ Three complementary academic tools support research design, evidence verificatio
 
 | Tool | Purpose | Plugin and standalone instructions |
 | --- | --- | --- |
-| **Survey Designer** | Design, review and export academic questionnaires | Public ChatGPT listing pending · [Package](plugins/survey-designer/) · [Guide](docs/survey-designer.md) · [ChatGPT edition](students/survey-designer/README.md) |
-| **Research Proposal Modeling** | Develop Master's and doctoral research proposals, verify scholarship and plan chapters | Public ChatGPT listing pending · [Package](plugins/research-proposal-modeling/) · [Guide and ChatGPT edition](workflows/research-proposal-modeling/README.md) |
-| **ITASIA Style Guidelines** | Check thesis formatting, Chicago citations, foreign-language conventions, research ethics and AI-use requirements | [Existing personal ChatGPT plugin](https://chatgpt.com/plugins/plugin_54816cb7250081918d068168aa98d4d7) (version 0.112.0; separate from this package) · [Package and guide](plugins/itasia-style-guidelines/README.md) · [Standalone digest](plugins/itasia-style-guidelines/references/ITASIA-Style-Guidelines.md) |
-
-**Web publication status (December 11, 2026):** The GitHub catalog contains all three packages, but this does not publish them to ChatGPT's public directory. New public registration through OpenAI Platform is blocked by the publisher account's developer identity verification. No verified public listing URL is available yet for Survey Designer or Research Proposal Modeling. The existing style plugin was converted from a CustomGPT and is accessible to its owner; public installation by others has not been verified. See the [publication audit](docs/publication-audit.md).
+| **Survey Designer** | Design, review and export academic questionnaires | [Plugin](plugins/survey-designer/) · [Guide](docs/survey-designer.md) · [ChatGPT edition](students/survey-designer/README.md) |
+| **Research Proposal Modeling** | Develop Master's and doctoral research proposals, verify scholarship and plan chapters | [Plugin](plugins/research-proposal-modeling/) · [Guide and ChatGPT edition](workflows/research-proposal-modeling/README.md) |
+| **ITASIA Style Guidelines** | Check thesis formatting, Chicago citations, foreign-language conventions, research ethics and AI-use requirements | [Plugin, guide and reference digest](plugins/itasia-style-guidelines/README.md) |
 
 ## Install plugins from the same marketplace
 
 <a id="install-both-plugins-from-the-same-marketplace"></a>
 
-This graphical installation method applies to clients that expose **Add plugin marketplace**. It is not a public ChatGPT web publication procedure. In the personal ChatGPT web account checked on December 11, 2026, Add offered **Create plugin**, **Upload plugin archive**, and **Add custom MCP server**, with no GitHub marketplace import control.
+Use this method if your ChatGPT or Codex client supports adding GitHub plugin marketplaces.
 
 Open **Customize → Plugins**, select **Add** in the upper-right corner, then **Add plugin marketplace**. Enter the values shown in this illustrated example of the dialog:
 
@@ -57,9 +55,7 @@ codex plugin add research-proposal-modeling@jgkarlin-workflows
 codex plugin add itasia-style-guidelines@jgkarlin-workflows
 ```
 
-For an existing marketplace, use `codex plugin marketplace upgrade jgkarlin-workflows` first. These commands configure the client marketplace; they do not register public ChatGPT listings. Live web installation of these repository packages has not been verified.
-
-Workspace administrators can instead use **Admin → Plugins → Add → Import marketplace**, with source `https://github.com/JGKarlin/plugins-and-workflows`, an empty Path, and branch `main`. Review import results and use **Marketplaces → Sync now** for updates. This requires workspace-admin access. Public directory publication uses the [OpenAI submission portal](https://platform.openai.com/plugins), developer identity verification, package checks, review, and publication. See [official import instructions](https://learn.chatgpt.com/docs/enterprise/plugin-management) and [public submission instructions](https://developers.openai.com/plugins/deploy/submission).
+For an existing marketplace, use `codex plugin marketplace upgrade jgkarlin-workflows` first. Marketplace availability depends on the client. Research Proposal Modeling and ITASIA Style Guidelines follow the existing repository packaging convention; live client installation has not yet been tested.
 
 ## Use the tools in regular ChatGPT (no marketplace required)
 
@@ -79,7 +75,7 @@ Survey Designer connects research objectives and hypotheses to measures, questio
 
 Approve the focus, title and search terms before drafting. The workflow develops the introduction, literature review, research questions, hypotheses or working propositions, methodology, significance, ethics, limitations and bibliography one section at a time. Explicitly approve each section before continuing. After the ninth section, develop an annotated chapter outline. Install and connect SciSpace and Consensus using the instructions above.
 
-[Full instructions](workflows/research-proposal-modeling/README.md) · [Standalone instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) · [Release downloads](https://github.com/JGKarlin/plugins-and-workflows/releases/tag/research-proposal-modeling-v1.0.0)
+[Full instructions](workflows/research-proposal-modeling/README.md) · [Standalone instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt)
 
 ### ITASIA Style Guidelines
 
@@ -87,7 +83,7 @@ Approve the focus, title and search terms before drafting. The workflow develops
 
 Consult the March 23, 2026 ITASIA guidelines for Master's and doctoral thesis formatting, Chicago 17th-edition documentation, romanization, research ethics, copyright and permitted AI assistance. The plugin includes a source-derived reference digest with page references and a link to the official PDF. It does not require SciSpace or Consensus.
 
-[Full instructions and reference digest](plugins/itasia-style-guidelines/README.md) · [Standalone ChatGPT edition](workflows/itasia-style-guidelines/ITASIA-Style-Guidelines-ChatGPT.txt) · [Release downloads](https://github.com/JGKarlin/plugins-and-workflows/releases/tag/itasia-style-guidelines-v1.0.0)
+[Full instructions and reference digest](plugins/itasia-style-guidelines/README.md)
 
 ## Research integrity and limitations
 
