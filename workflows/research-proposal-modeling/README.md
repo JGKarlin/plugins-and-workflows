@@ -9,12 +9,22 @@ The workflow takes a researcher from a tentative topic through a defensible rese
 Sign in to ChatGPT. A free account is sufficient to begin, subject to account-specific plugin access and usage limits.
 
 1. In the sidebar, open **Customize**, then choose **Plugins**.
+
+   [![ChatGPT Customize sidebar with the Plugins icon circled in red](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg)](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg)
+
+   *Open Customize in the sidebar and select Plugins.*
+
 2. Search for **SciSpace** and **Consensus**, or locate both in the **Education** category.
+
+   [![SciSpace and Consensus circled in red in the Education section of the Plugins directory](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg)](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg)
+
+   *Find SciSpace and Consensus in the Education section of the Plugins directory.*
+
 3. Open each listing, select **Install plugin**, and complete any connection or authorization prompts.
 
 The workflow uses web search together with SciSpace and Consensus to locate and cross-check scholarship, particularly before drafting the literature review and bibliography. Installing them does not guarantee access to full-text articles or eliminate the need for independent verification. If either is unavailable, tell ChatGPT and follow the guide's source-verification fallback.
 
-The ITASIA course website illustrates these steps with two annotated screenshots: the Plugins icon in Customize and the SciSpace and Consensus listings in Education. A third screenshot shows the chat's three-dot menu and Rename command. Interface labels may change.
+The annotated screenshots above come from the ITASIA course website. Select either image to open the original. Interface labels may change.
 
 ## For students using an instructor's shared Project
 
