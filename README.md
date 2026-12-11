@@ -75,7 +75,7 @@ Survey Designer connects research objectives and hypotheses to measures, questio
 
 Approve the focus, title and search terms before drafting. The workflow develops the introduction, literature review, research questions, hypotheses or working propositions, methodology, significance, ethics, limitations and bibliography one section at a time. Explicitly approve each section before continuing. After the ninth section, develop an annotated chapter outline. Install and connect SciSpace and Consensus using the instructions above.
 
-[Full instructions](workflows/research-proposal-modeling/README.md) · [Standalone instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt)
+[Full instructions](workflows/research-proposal-modeling/README.md) · [Standalone instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) · [Release downloads](https://github.com/JGKarlin/plugins-and-workflows/releases/tag/research-proposal-modeling-v1.0.0)
 
 ### ITASIA Style Guidelines
 
@@ -83,7 +83,7 @@ Approve the focus, title and search terms before drafting. The workflow develops
 
 Consult the March 23, 2026 ITASIA guidelines for Master's and doctoral thesis formatting, Chicago 17th-edition documentation, romanization, research ethics, copyright and permitted AI assistance. The plugin includes a source-derived reference digest with page references and a link to the official PDF. It does not require SciSpace or Consensus.
 
-[Full instructions and reference digest](plugins/itasia-style-guidelines/README.md)
+[Full instructions and reference digest](plugins/itasia-style-guidelines/README.md) · [Standalone ChatGPT edition](workflows/itasia-style-guidelines/ITASIA-Style-Guidelines-ChatGPT.txt) · [Release downloads](https://github.com/JGKarlin/plugins-and-workflows/releases/tag/itasia-style-guidelines-v1.0.0)
 
 ## Research integrity and limitations
 
