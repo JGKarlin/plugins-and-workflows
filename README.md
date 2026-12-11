@@ -6,37 +6,50 @@ Three complementary academic tools support research design, evidence verificatio
 
 ## Choose an academic tool
 
-| Tool | Purpose | Plugin and standalone instructions |
-| --- | --- | --- |
-| **Survey Designer** | Design, review and export academic questionnaires | [Plugin](plugins/survey-designer/) · [Guide](docs/survey-designer.md) · [ChatGPT edition](students/survey-designer/README.md) |
-| **Research Proposal Modeling** | Develop Master's and doctoral research proposals, verify scholarship and plan chapters | [Plugin](plugins/research-proposal-modeling/) · [Guide and ChatGPT edition](workflows/research-proposal-modeling/README.md) |
-| **ITASIA Style Guidelines** | Check thesis formatting, Chicago citations, foreign-language conventions, research ethics and AI-use requirements | [Plugin, guide and reference digest](plugins/itasia-style-guidelines/README.md) |
+| Tool | Use it to | Guide | Standalone instructions for ChatGPT web |
+| --- | --- | --- | --- |
+| **Survey Designer** | Design, review, and export an academic questionnaire | [Survey Designer guide](docs/survey-designer.md) | [Survey Designer instruction file](students/survey-designer/Survey-Designer-ChatGPT.txt) |
+| **Research Proposal Modeling** | Develop a graduate research proposal, verify scholarship, and outline chapters | [Research Proposal Modeling guide](workflows/research-proposal-modeling/README.md) | [Research Proposal Modeling instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) |
+| **ITASIA Style Guidelines** | Check thesis formatting, Chicago citations, romanization, research ethics, and AI use | [ITASIA Style Guidelines guide](plugins/itasia-style-guidelines/README.md) | [ITASIA Style Guidelines instruction file](workflows/itasia-style-guidelines/ITASIA-Style-Guidelines-ChatGPT.txt) · [Open converted plugin in ChatGPT](https://chatgpt.com/plugins/plugin_54816cb7250081918d068168aa98d4d7) (access varies) |
+
+[Install the plugins in the desktop app](#install-plugins-from-the-same-marketplace) · [Start using a plugin](#start-using-a-plugin) · [Use the workflows in a browser](#use-the-workflows-in-chatgpt-on-the-web)
 
 ## Install plugins from the same marketplace
 
 <a id="install-both-plugins-from-the-same-marketplace"></a>
 
-Use this method if your ChatGPT or Codex client supports adding GitHub plugin marketplaces.
+1. In the **ChatGPT desktop app**, open **Plugins** from the Chat view. If your sidebar has **Customize**, open **Customize → Plugins**.
+2. In the Plugins manager, choose **Add → Add plugin marketplace**. Enter these settings and select **Add marketplace**.
 
-Open **Customize → Plugins**, select **Add** in the upper-right corner, then **Add plugin marketplace**. Enter the values shown in this illustrated example of the dialog:
+   <img src="docs/images/add-plugin-marketplace.svg" alt="Add plugin marketplace dialog filled in for JGKarlin/plugins-and-workflows on main with sparse paths empty" width="540">
 
-<img src="docs/images/add-plugin-marketplace.svg" alt="Completed Add plugin marketplace dialog: Source JGKarlin/plugins-and-workflows; Git ref main; Sparse paths empty; select Add marketplace" width="540">
+   *The desktop marketplace dialog with the repository settings filled in.*
 
-*Illustration based on the supplied ChatGPT screenshot, with the repository settings filled in.*
+   | Field | Enter |
+   | --- | --- |
+   | Source | `JGKarlin/plugins-and-workflows` |
+   | Git ref | `main` |
+   | Sparse paths | Leave empty |
 
-| Field | Enter |
+3. Open **Browse directory** and choose **Jason Karlin's Plugins and Workflows**. Open each plugin you want and select **Install**, or use the **+** next to its name. Return to the Plugins manager to check that the installed plugins are enabled.
+
+If you already added the repo, use the **Marketplace** tab in the desktop Plugins manager to refresh the source, then reopen its listing in the directory. All three plugins use the same marketplace.
+
+These instructions use the desktop app’s GitHub marketplace. ChatGPT on the web can show plugins imported by a workspace admin. For workspace deployment, import `https://github.com/JGKarlin/plugins-and-workflows` with **Path** empty and **Branch, tag, or commit** set to `main`. See the [OpenAI workspace import instructions](https://learn.chatgpt.com/docs/enterprise/plugin-management#configure-a-marketplace-sync).
+
+## Start using a plugin
+
+In the desktop app, start a new chat after installation. Type `@` and the plugin name, then select the plugin or its skill from the suggestions. Use one of the prompts below. You can use the same prompts with the standalone instruction files in a browser.
+
+| Plugin | Try this in your first chat |
 | --- | --- |
-| Source | `JGKarlin/plugins-and-workflows` |
-| Git ref | `main` |
-| Sparse paths | Leave empty |
+| **Survey Designer** | “Help me design an academic survey about [topic] for [population]. Begin with the most important design question.” You can also bring a draft questionnaire for review. Review the complete instrument before choosing an export format. |
+| **Research Proposal Modeling** | “I’m preparing a Master’s thesis or doctoral dissertation on [topic]. Help me define the research focus before drafting.” Approve the focus, title, and search terms first. Review each of the nine sections before moving on to the chapter outline. |
+| **ITASIA Style Guidelines** | “Check this citation against ITASIA’s Chicago 17 author-date rules and explain any corrections.” You can also ask about notes and bibliography, page layout, romanization, or the program’s AI-use rules. |
 
-Select **Add marketplace**. In the marketplace named **Jason Karlin's Plugins and Workflows**, install **Survey Designer**, **Research Proposal Modeling**, and/or **ITASIA Style Guidelines**. Enable the desired plugin and start a new chat. If the marketplace is already registered, refresh it to discover newly added plugins.
+### Connect SciSpace and Consensus for Research Proposal Modeling
 
-For Research Proposal Modeling, also install **SciSpace** and **Consensus** separately from the Plugins directory. These are academic research services, not components bundled with this marketplace.
-
-### Install SciSpace and Consensus
-
-Open Customize and choose Plugins.
+Install and connect these two academic research services separately. Open the Plugins directory in the ChatGPT app or browser where you will run the workflow.
 
 <a href="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg"><img src="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg" alt="Customize sidebar: Plugins circled in red" width="540"></a>
 
@@ -44,26 +57,31 @@ Find both plugins in Education or search for them by name.
 
 <a href="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg"><img src="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg" alt="SciSpace and Consensus circled in the Education plugin directory" width="540"></a>
 
-Open each listing, select **Install plugin**, and complete connection prompts. Research Proposal Modeling uses both services together with web search to locate and cross-check scholarship for the literature review and bibliography. Account limits and source access vary; verify original scholarship independently.
+Open [SciSpace](https://chatgpt.com/plugins/plugin_asdk_app_69439d715a7c8191aed9e2f6649e105f) and [Consensus](https://chatgpt.com/plugins/plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4). Select **Install plugin** on each listing and complete its connection prompts. The workflow uses both services alongside web search to find and cross-check scholarship for the literature review and bibliography. If one is unavailable, tell ChatGPT and follow the guide’s source verification steps.
 
-### Alternative: Codex command line
+<details>
+<summary>Install with the Codex command line</summary>
 
 ```sh
-codex plugin marketplace add JGKarlin/plugins-and-workflows
+codex plugin marketplace add JGKarlin/plugins-and-workflows --ref main
 codex plugin add survey-designer@jgkarlin-workflows
 codex plugin add research-proposal-modeling@jgkarlin-workflows
 codex plugin add itasia-style-guidelines@jgkarlin-workflows
 ```
 
-For an existing marketplace, use `codex plugin marketplace upgrade jgkarlin-workflows` first. On December 11, 2026, the local client marketplace was refreshed and all three plugins were installed successfully; a separate registry readback confirmed they were installed and enabled. Graphical directory visibility and browser installation remain unverified. See the [installation audit](docs/publication-audit.md) for the checks and their limits.
+For an existing marketplace, run `codex plugin marketplace upgrade jgkarlin-workflows`. Verify the installed plugins with `codex plugin list --marketplace jgkarlin-workflows`.
 
-## Use the tools in regular ChatGPT (no marketplace required)
+</details>
 
-Download the corresponding guide or reference digest from the comparison table, attach it in a new chat, and ask ChatGPT to follow it. You can also paste the complete guide into the conversation. Keep working in the same conversation. Users of an instructor-configured shared Project should follow that Project's directions; never upload confidential or identifying participant information.
+## Use the workflows in ChatGPT on the web
+
+<a id="use-the-tools-in-regular-chatgpt-no-marketplace-required"></a>
+
+Open the standalone instruction file for your workflow from the table above. Download it and attach it to a new ChatGPT chat, or paste its full contents. Ask ChatGPT to **follow the attached instructions**, then add your starter prompt. Continue in that chat so your decisions carry forward.
+
+The direct ChatGPT link for ITASIA opens the version converted from the original Custom GPT. Access has been confirmed in the owner’s account. If the listing is unavailable to you, use the standalone instruction file above.
 
 ### Survey Designer
-
-> Follow the attached Survey Designer guide. Help me design an academic survey about [topic]. Begin with the most important research-design question.
 
 Survey Designer connects research objectives and hypotheses to measures, questions, response options, sampling limitations and interpretation. Review the instrument before selecting an export format. Supported workflows include Word, PDF, Google Forms scripts, Qualtrics, XLSForm, LimeSurvey and CSV codebooks. Test the actual instrument before collecting data.
 
@@ -71,15 +89,11 @@ Survey Designer connects research objectives and hypotheses to measures, questio
 
 ### Research Proposal Modeling
 
-> Follow the Research Proposal Modeling workflow. I am preparing a [Master's thesis/doctoral dissertation] about [topic]. Help me clarify and approve my research focus before drafting.
-
-Approve the focus, title and search terms before drafting. The workflow develops the introduction, literature review, research questions, hypotheses or working propositions, methodology, significance, ethics, limitations and bibliography one section at a time. Explicitly approve each section before continuing. After the ninth section, develop an annotated chapter outline. Install and connect SciSpace and Consensus using the instructions above.
+The workflow develops the introduction, literature review, research questions, hypotheses or working propositions, methodology, significance, ethics, limitations, and bibliography. Install and connect SciSpace and Consensus using the instructions above.
 
 [Full instructions](workflows/research-proposal-modeling/README.md) · [Standalone instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) · [Release downloads](https://github.com/JGKarlin/plugins-and-workflows/releases/tag/research-proposal-modeling-v1.0.0)
 
 ### ITASIA Style Guidelines
-
-> Answer my question using the ITASIA Style Guidelines for Thesis Writing. Check this citation or formatting example against the applicable rule.
 
 Consult the March 23, 2026 ITASIA guidelines for Master's and doctoral thesis formatting, Chicago 17th-edition documentation, romanization, research ethics, copyright and permitted AI assistance. The plugin includes a source-derived reference digest with page references and a link to the official PDF. It does not require SciSpace or Consensus.
 
@@ -98,6 +112,7 @@ plugins/research-proposal-modeling/       Research Proposal Modeling plugin
 plugins/itasia-style-guidelines/          ITASIA Style Guidelines plugin
 students/survey-designer/                 Standalone Survey Designer guide
 workflows/research-proposal-modeling/     Standalone proposal guide
+workflows/itasia-style-guidelines/         Standalone style guide
 docs/                                    Detailed documentation and test reports
 tests/                                   Package and script tests
 ```
