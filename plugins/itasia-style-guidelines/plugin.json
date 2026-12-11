@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "itasia-style-guidelines",
+  "version": "1.0.0",
+  "description": "Consult the ITASIA thesis writing and formatting guidelines for Master's theses and doctoral dissertations at the University of Tokyo.",
+  "author": {
+    "name": "Jason G. Karlin"
+  },
+  "keywords": [
+    "ITASIA",
+    "academic-writing",
+    "Chicago-style",
+    "thesis-formatting",
+    "research-integrity"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ITASIA Style Guidelines",
+        "shortDescription": "ITASIA thesis formatting and Chicago citation guidance",
+        "longDescription": "Answers questions about ITASIA thesis and dissertation formatting, Chicago documentation, foreign-language sources, research ethics, copyright, and permitted AI use. Based on the March 23, 2026 guidelines.",
+        "developerName": "Jason G. Karlin",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "defaultPrompt": [
+          "Help me check my thesis formatting or citation against the ITASIA Style Guidelines."
+        ]
+      }
+    }
+  }
+}
