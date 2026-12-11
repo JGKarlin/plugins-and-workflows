@@ -4,7 +4,10 @@ A guided workflow for Master's thesis and doctoral dissertation **research-desig
 
 The workflow takes a researcher from a tentative topic through a defensible research focus, searchable title, verified academic literature, research questions, hypotheses or interpretive propositions, methodology, significance, ethics, limitations, bibliography, and an annotated thesis chapter plan.
 
-[Use in ChatGPT](#use-in-regular-chatgpt) · [Install in Claude](#install-in-claude) · [Install in ChatGPT desktop or Codex](../../README.md#install-plugins-from-the-same-marketplace)
+- **Open the ChatGPT Project.** Sign in, join if prompted, and start a chat. The workflow is built in. [Open Research Proposal Modeling](https://chatgpt.com/g/g-p-6b14fb7645c481918ea6598757893e86-research-proposal-modeling/project)
+- **Install the marketplace plugin.** The **Research Proposal Modeling** plugin contains the `model-research-proposal` skill. Install it once and select the skill when you want to start a proposal. [Installation steps](#install-the-marketplace-plugin)
+
+Project members can see its chats and files. For private work, use the [standalone workflow in a regular chat](#use-in-regular-chatgpt).
 
 ## Use in regular ChatGPT
 
@@ -36,7 +39,11 @@ The workflow uses web search together with SciSpace and Consensus to locate and 
 
 The annotated screenshots above come from the ITASIA course website. Select either image to open the original. Interface labels may change.
 
-## Install in Claude
+## Install the marketplace plugin
+
+Use `JGKarlin/plugins-and-workflows` as the marketplace source. In ChatGPT desktop or Codex, follow the [desktop marketplace instructions](../../README.md#install-plugins-from-the-same-marketplace) and install **Research Proposal Modeling**. Then select `model-research-proposal` in a new chat.
+
+### Install in Claude
 
 1. In Claude, open **Customize → Plugins**. Choose **Add → Add marketplace → Add from a repository**.
 2. Enter `JGKarlin/plugins-and-workflows` and add the marketplace.
@@ -45,7 +52,7 @@ The annotated screenshots above come from the ITASIA course website. Select eith
 
 See [Claude's marketplace instructions](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) for account and workspace requirements.
 
-### Install from the Claude Code command line
+#### Install from the Claude Code command line
 
 ```sh
 claude plugin marketplace add JGKarlin/plugins-and-workflows
