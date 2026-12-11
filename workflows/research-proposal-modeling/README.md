@@ -12,13 +12,13 @@ Sign in to ChatGPT. A free account is sufficient to begin, subject to account-sp
 
 1. In the sidebar, open **Customize**, then choose **Plugins**.
 
-   [![ChatGPT Customize sidebar with the Plugins icon circled in red](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg)](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg)
+   <a href="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg"><img src="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-menu.svg" alt="ChatGPT Customize sidebar with the Plugins icon circled in red" width="540"></a>
 
    *Open Customize in the sidebar and select Plugins.*
 
 2. Search for **SciSpace** and **Consensus**, or locate both in the **Education** category.
 
-   [![SciSpace and Consensus circled in red in the Education section of the Plugins directory](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg)](https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg)
+   <a href="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg"><img src="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg" alt="SciSpace and Consensus circled in red in the Education section of the Plugins directory" width="540"></a>
 
    *Find SciSpace and Consensus in the Education section of the Plugins directory.*
 
