@@ -1,0 +1,10 @@
+{
+  "name": "research-proposal-modeling",
+  "version": "1.0.0",
+  "description": "Guided graduate research proposal modeling for humanities and social sciences, with scholarly source verification and section-by-section approval.",
+  "author": {
+    "name": "Jason G. Karlin"
+  },
+  "homepage": "https://github.com/JGKarlin/plugins-and-workflows/tree/main/workflows/research-proposal-modeling",
+  "repository": "https://github.com/JGKarlin/plugins-and-workflows"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "jgkarlin-workflows",
+  "description": "Jason G. Karlin's tools for academic research and writing.",
+  "owner": {
+    "name": "Jason G. Karlin"
+  },
+  "plugins": [
+    {
+      "name": "research-proposal-modeling",
+      "source": "./plugins/research-proposal-modeling",
+      "description": "Guide a graduate research proposal from an initial topic through source verification, nine approved sections, and an annotated chapter outline."
+    }
+  ]
+}
