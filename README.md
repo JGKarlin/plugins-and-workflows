@@ -18,7 +18,11 @@ Two complementary academic workflows help researchers make informed design decis
 
 Use this method if your ChatGPT or Codex client supports adding GitHub plugin marketplaces.
 
-Open **Customize → Plugins**, select **Add**, then **Add plugin marketplace**. Complete the dialog as follows:
+Open **Customize → Plugins**, select **Add** in the upper-right corner, then **Add plugin marketplace**. Enter the values shown in this illustrated example of the dialog:
+
+![Completed Add plugin marketplace dialog: Source JGKarlin/plugins-and-workflows; Git ref main; Sparse paths empty; select Add marketplace](docs/images/add-plugin-marketplace.svg)
+
+*Illustration based on the supplied ChatGPT screenshot, with the repository settings filled in.*
 
 | Field | Enter |
 | --- | --- |
