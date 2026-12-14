@@ -1,13 +1,24 @@
 # Research Proposal Modeling
 
-A guided workflow by Jason G. Karlin for modeling a master's thesis or doctoral dissertation proposal in the humanities and social sciences. Version **1.1.3** covers nine approved sections and an annotated chapter outline. No ChatGPT Project is required. For the installation methods documented here, use the ChatGPT desktop app. Regular ChatGPT on the web can run the files without installing the plugin.
+A guided plugin by Jason G. Karlin for modeling a master’s thesis or doctoral dissertation proposal in the humanities and social sciences. Version **1.1.3** covers nine proposal sections and an annotated chapter outline.
 
-## Use in regular ChatGPT
+<a id="install-the-marketplace-plugin"></a>
 
-1. Download the [workflow instructions](Research-Proposal-Modeling-ChatGPT.txt) and the [ITASIA Style Guidelines PDF](../../plugins/research-proposal-modeling/skills/model-research-proposal/references/ITASIA%20Style%20Guidelines.pdf). The instruction file already includes the full Proposal Section Reference; you do not need to attach it separately.
-2. Start a new, private ChatGPT conversation and attach both files. If ChatGPT cannot read the instruction file, paste its full text into the chat instead. Keep working in that same chat.
-3. Send: “Read the attached Research Proposal Modeling workflow and ITASIA Style Guidelines, then follow the workflow. My name is [name].”
-4. Answer the onboarding questions, approve the research focus and search terms, then review and approve one section at a time. The outline is a separate final approval.
+## Install from the marketplace (recommended)
+
+In the **ChatGPT desktop app**, follow the [shared marketplace setup](../../README.md#install-plugins-from-the-same-marketplace), then install and enable **Research Proposal Modeling**. If you’ve already added the marketplace, refresh it in the desktop Plugins manager.
+
+<a id="import-the-plugin-zip-where-supported"></a>
+
+## Install from the ZIP download
+
+Download the [Research Proposal Modeling plugin ZIP](Research-Proposal-Modeling-1.1.3.zip). In the **ChatGPT desktop app**, open **Plugins** and choose ZIP upload if your account or workspace offers it. Upload the ZIP without extracting it, save the imported plugin, and enable it. If ZIP upload isn’t available, use the marketplace instead.
+
+Both installation methods use the **ChatGPT desktop app**, not ChatGPT on the web.
+
+## Start using the plugin
+
+Open a new **Work** chat in the desktop app, type `@`, and select the installed **Research Proposal Modeling** workflow. Give the name to use on the proposal, answer the onboarding questions, and approve the focus and search terms. Review and approve one section at a time, then review the chapter outline separately.
 
 ### Connect the research and saving tools
 
@@ -17,7 +28,7 @@ A guided workflow by Jason G. Karlin for modeling a master's thesis or doctoral 
 
 ### Set up Google Drive for automatic saving
 
-Google Drive is optional and connects separately from Research Proposal Modeling. You can connect it in ChatGPT on the web or in the desktop app where you’ll run the workflow, if it’s available to your account. No Google Drive desktop sync app, separate Google Docs plugin, or ChatGPT Project is needed.
+Google Drive is optional and connects separately from Research Proposal Modeling. Connect it in the ChatGPT desktop app if it’s available to your account. No Google Drive desktop sync app, separate Google Docs plugin, or ChatGPT Project is needed.
 
 1. **Find the app.** Open the [Google Drive plugin listing](https://chatgpt.com/plugins/plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7), or search for **Google Drive** in ChatGPT’s Plugins directory. Select **Install** if offered, then **Connect** when prompted. If it’s already connected, check the account in **Settings → Apps**.
 2. **Authorize the right Google account.** Sign in to the account where you want the proposal saved. Review the requested permissions and complete Google’s authorization. The workflow needs permission to **create and edit Google Docs**, not just find or read Drive files. If ChatGPT asks to confirm a write, check the destination before approving it.
@@ -28,20 +39,6 @@ Google Drive is optional and connects separately from Research Proposal Modeling
 
 **Manual fallback:** Choose manual saving and paste each approved section and the outline into the same Word or Google Docs document. Ask for a copy box if you want plain text. Manual saving does not change the research or section-approval requirements.
 
-## Install the marketplace plugin
-
-In the ChatGPT desktop app, add or refresh `JGKarlin/plugins-and-workflows` on `main` using the [marketplace instructions](../../README.md#install-plugins-from-the-same-marketplace). Install **Research Proposal Modeling**. In a new Work chat, use **@** to select it and give the name to use on the proposal. The plugin contains the `model-research-proposal` skill. In Codex, select the skill from the skill picker. The academic apps and Drive are still separate; installing the workflow does not add or authorize them.
-
-## Import the plugin ZIP where supported
-
-Download [Research Proposal Modeling 1.1.3 ZIP](Research-Proposal-Modeling-1.1.3.zip). It contains the skill, Proposal Section Reference, and the ITASIA Style Guidelines PDF. In the **ChatGPT desktop app**, open **Plugins**. If your account or workspace offers a **plugin ZIP upload** option there, upload the ZIP without unzipping it. Do not look for this installation option in the web Plugins menu. Save the imported plugin, then enable or select it in a new chat. Upload access depends on your account or workspace permissions; see [OpenAI’s plugin controls](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins). If no upload entry is available, use the desktop marketplace or the two-file regular-chat route above. Attaching the ZIP to an ordinary conversation does not install a plugin.
-
-### Install in Claude
-
-The existing Claude marketplace entry is still available. In Claude, open **Customize → Plugins**, add the marketplace from `JGKarlin/plugins-and-workflows`, then install **Research Proposal Modeling** and select **model-research-proposal**. The complete workflow described here is designed for ChatGPT; do not assume ChatGPT's Consensus, SciSpace, or Google Drive actions are available in Claude. See [Claude’s marketplace instructions](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
-
 ## Research integrity
 
-Use the model to plan and critique research, not as submission-ready scholarship. Read and cite original sources, verify claims, don't upload confidential material, and follow your institution’s rules on AI use, ethics, style, and submission. The bundled ITASIA PDF is the University of Tokyo ITASIA *Style Guidelines for Thesis Writing*, dated March 23, 2026. See the [official PDF](https://drive.google.com/file/d/1zs16_JU3gaM5t5PTEn1kMKRGWJd0m6ku/view) and follow any later revisions published by the program.
-
-[Plugin source](../../plugins/research-proposal-modeling/) · [Proposal Section Reference](../../plugins/research-proposal-modeling/skills/model-research-proposal/references/Proposal%20Section%20Reference.md)
+Use the model to plan and critique research, not as submission-ready scholarship. Read and cite original sources, verify claims, don't upload confidential material, and follow your institution’s rules on AI use, ethics, style, and submission. The bundled ITASIA PDF is the University of Tokyo ITASIA *Style Guidelines for Thesis Writing*, dated March 23, 2026. Follow any later revisions published by the program.
