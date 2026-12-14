@@ -14,7 +14,7 @@ Three complementary academic tools support research design, evidence verificatio
 
 ## Two ways to install
 
-1. **Recommended: [Add the GitHub marketplace](#install-plugins-from-the-same-marketplace).** Add this repository once in the ChatGPT desktop app, then install any of the three plugins from its catalog. No ZIP download needed.
+1. **Recommended: [Add the GitHub marketplace](#install-plugins-from-the-same-marketplace).** In the ChatGPT desktop app, add this repository once, then install any of the three plugins from its catalog. **You cannot add this GitHub marketplace yourself from ChatGPT on the web.** No ZIP download needed.
 2. **[Download an individual plugin ZIP](#install-an-individual-plugin-zip).** Choose just the plugin you want. Direct ZIP import depends on your ChatGPT account or workspace permissions.
 
 Just want to run a workflow in an ordinary chat without installing a plugin? See [Use the workflows in ChatGPT on the web](#use-the-workflows-in-chatgpt-on-the-web).
@@ -40,7 +40,7 @@ Just want to run a workflow in an ordinary chat without installing a plugin? See
 
 If you already added the repo, use the **Marketplace** tab in the desktop Plugins manager to refresh the source, then reopen its listing in the directory. All three plugins use the same marketplace.
 
-These instructions use the desktop app’s GitHub marketplace. ChatGPT on the web can show plugins imported by a workspace admin. For workspace deployment, import `https://github.com/JGKarlin/plugins-and-workflows` with **Path** empty and **Branch, tag, or commit** set to `main`. See the [OpenAI workspace import instructions](https://learn.chatgpt.com/docs/enterprise/plugin-management#configure-a-marketplace-sync).
+Adding a GitHub marketplace yourself is a desktop-app feature. ChatGPT on the web does not offer this personal marketplace setup. A workspace admin can separately import the marketplace for their workspace; its plugins may then appear for members on the web. For workspace deployment, import `https://github.com/JGKarlin/plugins-and-workflows` with **Path** empty and **Branch, tag, or commit** set to `main`. See the [OpenAI workspace import instructions](https://learn.chatgpt.com/docs/enterprise/plugin-management#configure-a-marketplace-sync).
 
 ## Install an individual plugin ZIP
 
