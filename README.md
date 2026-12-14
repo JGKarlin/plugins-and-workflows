@@ -12,7 +12,12 @@ Three complementary academic tools support research design, evidence verificatio
 | <img src="plugins/research-proposal-modeling/assets/icon.svg" width="24" height="24" alt=""> **Research Proposal Modeling** | Develop a graduate research proposal, verify scholarship, and outline chapters | [Workflow guide](workflows/research-proposal-modeling/README.md) · [Install the marketplace plugin](workflows/research-proposal-modeling/README.md#install-the-marketplace-plugin) | [Use the standalone workflow](workflows/research-proposal-modeling/README.md#use-in-regular-chatgpt) |
 | <img src="plugins/itasia-style-guidelines/assets/icon.svg" width="24" height="24" alt=""> **ITASIA Style Guidelines** | Check thesis formatting, Chicago citations, romanization, research ethics, and AI use | [ITASIA Style Guidelines guide](plugins/itasia-style-guidelines/README.md) | [Open the ITASIA Style Guidelines ChatGPT Project](https://chatgpt.com/g/g-p-6b1b92a3b65c8191a3e1ee1919bd294e-itasia-style-guidelines/project) |
 
-[Install the plugins in the desktop app](#install-plugins-from-the-same-marketplace) · [Start using a plugin](#start-using-a-plugin) · [Use the workflows in a browser](#use-the-workflows-in-chatgpt-on-the-web)
+## Two ways to install
+
+1. **Recommended: [Add the GitHub marketplace](#install-plugins-from-the-same-marketplace).** Add this repository once in the ChatGPT desktop app, then install any of the three plugins from its catalog. No ZIP download needed.
+2. **[Download an individual plugin ZIP](#install-an-individual-plugin-zip).** Choose just the plugin you want. Direct ZIP import depends on your ChatGPT account or workspace permissions.
+
+Just want to run a workflow in an ordinary chat without installing a plugin? See [Use the workflows in ChatGPT on the web](#use-the-workflows-in-chatgpt-on-the-web).
 
 ## Install plugins from the same marketplace
 
@@ -36,6 +41,16 @@ Three complementary academic tools support research design, evidence verificatio
 If you already added the repo, use the **Marketplace** tab in the desktop Plugins manager to refresh the source, then reopen its listing in the directory. All three plugins use the same marketplace.
 
 These instructions use the desktop app’s GitHub marketplace. ChatGPT on the web can show plugins imported by a workspace admin. For workspace deployment, import `https://github.com/JGKarlin/plugins-and-workflows` with **Path** empty and **Branch, tag, or commit** set to `main`. See the [OpenAI workspace import instructions](https://learn.chatgpt.com/docs/enterprise/plugin-management#configure-a-marketplace-sync).
+
+## Install an individual plugin ZIP
+
+| Plugin | Download | Guide |
+| --- | --- | --- |
+| Survey Designer | [Survey Designer 1.0.1 ZIP](https://github.com/JGKarlin/plugins-and-workflows/releases/download/survey-designer-v1.0.1/Survey-Designer-1.0.1.zip) | [Survey Designer guide](docs/survey-designer.md#install-from-the-zip-download) |
+| ITASIA Style Guidelines | [ITASIA Style Guidelines 1.0.0 ZIP](https://github.com/JGKarlin/plugins-and-workflows/releases/download/itasia-style-guidelines-v1.0.0/ITASIA-Style-Guidelines-1.0.0.zip) | [Style Guidelines guide](plugins/itasia-style-guidelines/README.md) |
+| Research Proposal Modeling | [Research Proposal Modeling 1.1.0 ZIP](https://github.com/JGKarlin/plugins-and-workflows/raw/main/workflows/research-proposal-modeling/Research-Proposal-Modeling-1.1.0.zip) | [Proposal workflow guide](workflows/research-proposal-modeling/README.md#import-the-plugin-zip-where-supported) |
+
+In **Plugins**, choose the ZIP upload option if your account or workspace offers it. Upload the selected archive without unzipping, save the imported plugin, and select or enable it in a new chat. If ZIP upload is missing or disabled, use the recommended desktop marketplace. Survey Designer's guide also documents its extracted local marketplace setup for Codex. See [OpenAI’s plugin permissions guide](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins). Attaching a ZIP to an ordinary chat does not install it.
 
 ## Start using a plugin
 
@@ -76,6 +91,8 @@ For an existing marketplace, run `codex plugin marketplace upgrade jgkarlin-work
 ## Use the workflows in ChatGPT on the web
 
 <a id="use-the-tools-in-regular-chatgpt-no-marketplace-required"></a>
+
+These are ways to use the workflows without installing their plugins. For installation, use one of the two options above.
 
 ### Survey Designer
 
