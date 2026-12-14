@@ -57,7 +57,7 @@ Find both plugins in Education or search for them by name.
 
 <a href="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg"><img src="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg" alt="SciSpace and Consensus circled in the Education plugin directory" width="540"></a>
 
-Open [SciSpace](https://chatgpt.com/plugins/plugin_asdk_app_69439d715a7c8191aed9e2f6649e105f) and [Consensus](https://chatgpt.com/plugins/plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4). Select **Install plugin** on each listing and complete its connection prompts. The workflow uses both services alongside web search to find and cross-check scholarship for the literature review and bibliography. If one is unavailable, tell ChatGPT and follow the guide’s source verification steps.
+Open [SciSpace](https://chatgpt.com/plugins/plugin_asdk_app_69439d715a7c8191aed9e2f6649e105f) and [Consensus](https://chatgpt.com/plugins/plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4). Select **Install plugin** on each listing and complete its connection prompts. The workflow uses both services alongside web search to find and cross-check scholarship for the literature review and bibliography. If a required search is unavailable, the workflow reports the missing coverage and pauses before drafting the literature review.
 
 <details>
 <summary>Install with the Codex command line</summary>
@@ -87,16 +87,11 @@ Survey Designer connects research objectives and hypotheses to measures, questio
 
 ### Research Proposal Modeling
 
-- **Use the standalone workflow in ChatGPT.** Send the [direct GitHub workflow link](https://raw.githubusercontent.com/JGKarlin/plugins-and-workflows/main/workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) in a new chat and ask ChatGPT to read and follow it. If the link cannot be opened, attach or paste the [standalone instruction file](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt).
-- **Install the marketplace plugin.** Add `JGKarlin/plugins-and-workflows` in ChatGPT desktop, Codex, or Claude on the web and install **Research Proposal Modeling**. The plugin contains the `model-research-proposal` skill. Select it in a new chat to start. [Installation steps](workflows/research-proposal-modeling/README.md#install-the-marketplace-plugin)
+- **Regular ChatGPT:** Start a new private chat and attach the [workflow instructions](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) and the [ITASIA Style Guidelines PDF](plugins/research-proposal-modeling/skills/model-research-proposal/references/ITASIA%20Style%20Guidelines.pdf). The instructions include the Proposal Section Reference. Ask ChatGPT to follow the workflow and start by giving the name to use on the proposal.
+- **Installable plugin:** Use the [desktop marketplace](workflows/research-proposal-modeling/README.md#install-the-marketplace-plugin) or download the [1.1.0 plugin ZIP](workflows/research-proposal-modeling/Research-Proposal-Modeling-1.1.0.zip) if your account supports plugin ZIP upload. No ChatGPT Project is required.
+- **Research and saving:** Section 2 runs every approved term through web search, Consensus, and SciSpace before drafting. Connect the research apps separately. Connect Google Drive for automatic appends, or choose manual saving.
 
-1. Say whether you’re preparing a Master’s thesis or a doctoral dissertation, and paste a short topic description or abstract.
-2. Review and approve the research focus first, then approve the proposed title and 3–5 academic search terms before drafting begins.
-3. Review and approve one section at a time. The workflow covers nine sections, from the introduction and literature review through the bibliography, and adds an annotated chapter outline at the end.
-
-Connect SciSpace and Consensus separately when available to help verify sources for the literature review and bibliography. Follow the [connection steps above](#connect-scispace-and-consensus-for-research-proposal-modeling).
-
-[Full instructions](workflows/research-proposal-modeling/README.md) · [Install in Claude](workflows/research-proposal-modeling/README.md#install-in-claude) · [Release downloads](https://github.com/JGKarlin/plugins-and-workflows/releases/tag/research-proposal-modeling-v1.0.0)
+[Full instructions and setup](workflows/research-proposal-modeling/README.md)
 
 ### ITASIA Style Guidelines
 
