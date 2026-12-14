@@ -14,8 +14,10 @@ Three complementary academic tools support research design, evidence verificatio
 
 ## Two ways to install
 
+**Use the ChatGPT desktop app for both installation methods below.** The web Plugins page is not the setup path for these GitHub downloads. To use the workflows in a browser without installing a plugin, follow the separate instructions below.
+
 1. **Recommended: [Add the GitHub marketplace](#install-plugins-from-the-same-marketplace).** In the ChatGPT desktop app, add this repository once, then install any of the three plugins from its catalog. **You cannot add this GitHub marketplace yourself from ChatGPT on the web.** No ZIP download needed.
-2. **[Download an individual plugin ZIP](#install-an-individual-plugin-zip).** Choose just the plugin you want. Direct ZIP import depends on your ChatGPT account or workspace permissions.
+2. **[Download an individual plugin ZIP](#install-an-individual-plugin-zip).** Choose just the plugin you want. Direct ZIP import in the desktop app depends on what your account or workspace allows.
 
 Just want to run a workflow in an ordinary chat without installing a plugin? See [Use the workflows in ChatGPT on the web](#use-the-workflows-in-chatgpt-on-the-web).
 
@@ -50,7 +52,7 @@ Adding a GitHub marketplace yourself is a desktop-app feature. ChatGPT on the we
 | ITASIA Style Guidelines | [ITASIA Style Guidelines 1.0.0 ZIP](https://github.com/JGKarlin/plugins-and-workflows/releases/download/itasia-style-guidelines-v1.0.0/ITASIA-Style-Guidelines-1.0.0.zip) | [Style Guidelines guide](plugins/itasia-style-guidelines/README.md) |
 | Research Proposal Modeling | [Research Proposal Modeling 1.1.0 ZIP](https://github.com/JGKarlin/plugins-and-workflows/raw/main/workflows/research-proposal-modeling/Research-Proposal-Modeling-1.1.0.zip) | [Proposal workflow guide](workflows/research-proposal-modeling/README.md#import-the-plugin-zip-where-supported) |
 
-In **Plugins**, choose the ZIP upload option if your account or workspace offers it. Upload the selected archive without unzipping, save the imported plugin, and select or enable it in a new chat. If ZIP upload is missing or disabled, use the recommended desktop marketplace. Survey Designer's guide also documents its extracted local marketplace setup for Codex. See [OpenAI’s plugin permissions guide](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins). Attaching a ZIP to an ordinary chat does not install it.
+In the **ChatGPT desktop app**, open **Plugins** and choose the ZIP upload option if your account or workspace offers it. Upload the selected archive without unzipping, save the imported plugin, and select or enable it in a new chat. If ZIP upload is missing or disabled, use the recommended desktop marketplace instead of looking for ZIP import on the web. Survey Designer's guide also documents its extracted local marketplace setup for Codex. See [OpenAI’s plugin permissions guide](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins). Attaching a ZIP to an ordinary chat does not install it.
 
 ## Start using a plugin
 
