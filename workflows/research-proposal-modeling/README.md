@@ -1,6 +1,6 @@
 # Research Proposal Modeling
 
-A guided workflow by Jason G. Karlin for modeling a master's thesis or doctoral dissertation proposal in the humanities and social sciences. Version **1.1.0** covers nine approved sections and an annotated chapter outline. No ChatGPT Project is required.
+A guided workflow by Jason G. Karlin for modeling a master's thesis or doctoral dissertation proposal in the humanities and social sciences. Version **1.1.0** covers nine approved sections and an annotated chapter outline. No ChatGPT Project is required. For the installation methods documented here, use the ChatGPT desktop app. Regular ChatGPT on the web can run the files without installing the plugin.
 
 ## Use in regular ChatGPT
 
@@ -21,7 +21,7 @@ In the ChatGPT desktop app, add or refresh `JGKarlin/plugins-and-workflows` on `
 
 ## Import the plugin ZIP where supported
 
-Download [Research Proposal Modeling 1.1.0 ZIP](Research-Proposal-Modeling-1.1.0.zip). It contains the skill, Proposal Section Reference, and the ITASIA Style Guidelines PDF. If your ChatGPT account or workspace offers a **plugin ZIP upload** entry in Plugins, use that entry and upload the ZIP without unzipping it. Save the imported plugin, then enable or select it in a new chat. Upload access depends on your account or workspace permissions; see [OpenAI’s plugin controls](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins). If no upload entry is available, use the desktop marketplace or the two-file regular-chat route above. Attaching the ZIP to an ordinary conversation does not install a plugin.
+Download [Research Proposal Modeling 1.1.0 ZIP](Research-Proposal-Modeling-1.1.0.zip). It contains the skill, Proposal Section Reference, and the ITASIA Style Guidelines PDF. In the **ChatGPT desktop app**, open **Plugins**. If your account or workspace offers a **plugin ZIP upload** option there, upload the ZIP without unzipping it. Do not look for this installation option in the web Plugins menu. Save the imported plugin, then enable or select it in a new chat. Upload access depends on your account or workspace permissions; see [OpenAI’s plugin controls](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins). If no upload entry is available, use the desktop marketplace or the two-file regular-chat route above. Attaching the ZIP to an ordinary conversation does not install a plugin.
 
 ### Install in Claude
 
