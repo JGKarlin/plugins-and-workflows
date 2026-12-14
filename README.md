@@ -50,7 +50,7 @@ Adding a GitHub marketplace yourself is a desktop-app feature. ChatGPT on the we
 | --- | --- | --- |
 | Survey Designer | [Survey Designer 1.0.1 ZIP](https://github.com/JGKarlin/plugins-and-workflows/releases/download/survey-designer-v1.0.1/Survey-Designer-1.0.1.zip) | [Survey Designer guide](docs/survey-designer.md#install-from-the-zip-download) |
 | ITASIA Style Guidelines | [ITASIA Style Guidelines 1.0.0 ZIP](https://github.com/JGKarlin/plugins-and-workflows/releases/download/itasia-style-guidelines-v1.0.0/ITASIA-Style-Guidelines-1.0.0.zip) | [Style Guidelines guide](plugins/itasia-style-guidelines/README.md) |
-| Research Proposal Modeling | [Research Proposal Modeling 1.1.2 ZIP](https://github.com/JGKarlin/plugins-and-workflows/raw/main/workflows/research-proposal-modeling/Research-Proposal-Modeling-1.1.2.zip) | [Proposal workflow guide](workflows/research-proposal-modeling/README.md#import-the-plugin-zip-where-supported) |
+| Research Proposal Modeling | [Research Proposal Modeling 1.1.3 ZIP](https://github.com/JGKarlin/plugins-and-workflows/raw/main/workflows/research-proposal-modeling/Research-Proposal-Modeling-1.1.3.zip) | [Proposal workflow guide](workflows/research-proposal-modeling/README.md#import-the-plugin-zip-where-supported) |
 
 In the **ChatGPT desktop app**, open **Plugins** and choose the ZIP upload option if your account or workspace offers it. Upload the selected archive without unzipping, save the imported plugin, and select or enable it in a new chat. If ZIP upload is missing or disabled, use the recommended desktop marketplace instead of looking for ZIP import on the web. Survey Designer's guide also documents its extracted local marketplace setup for Codex. See [OpenAI’s plugin permissions guide](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins). Attaching a ZIP to an ordinary chat does not install it.
 
@@ -107,7 +107,7 @@ Survey Designer connects research objectives and hypotheses to measures, questio
 ### Research Proposal Modeling
 
 - **Regular ChatGPT:** Start a new private chat and attach the [workflow instructions](workflows/research-proposal-modeling/Research-Proposal-Modeling-ChatGPT.txt) and the [ITASIA Style Guidelines PDF](plugins/research-proposal-modeling/skills/model-research-proposal/references/ITASIA%20Style%20Guidelines.pdf). The instructions include the Proposal Section Reference. Ask ChatGPT to follow the workflow and start by giving the name to use on the proposal.
-- **Installable plugin:** Use the [desktop marketplace](workflows/research-proposal-modeling/README.md#install-the-marketplace-plugin) or download the [1.1.2 plugin ZIP](workflows/research-proposal-modeling/Research-Proposal-Modeling-1.1.2.zip) if your account supports plugin ZIP upload. No ChatGPT Project is required.
+- **Installable plugin:** Use the [desktop marketplace](workflows/research-proposal-modeling/README.md#install-the-marketplace-plugin) or download the [1.1.3 plugin ZIP](workflows/research-proposal-modeling/Research-Proposal-Modeling-1.1.3.zip) if your account supports plugin ZIP upload. No ChatGPT Project is required.
 - **Research and saving:** Section 2 runs every approved term through web search, Consensus, and SciSpace before drafting. Connect the research apps separately. Connect Google Drive for automatic appends, or choose manual saving.
 
 [Full instructions and setup](workflows/research-proposal-modeling/README.md)
