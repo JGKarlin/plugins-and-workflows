@@ -1,6 +1,6 @@
 # Research Proposal Modeling
 
-A guided workflow by Jason G. Karlin for modeling a master's thesis or doctoral dissertation proposal in the humanities and social sciences. Version **1.1.1** covers nine approved sections and an annotated chapter outline. No ChatGPT Project is required. For the installation methods documented here, use the ChatGPT desktop app. Regular ChatGPT on the web can run the files without installing the plugin.
+A guided workflow by Jason G. Karlin for modeling a master's thesis or doctoral dissertation proposal in the humanities and social sciences. Version **1.1.2** covers nine approved sections and an annotated chapter outline. No ChatGPT Project is required. For the installation methods documented here, use the ChatGPT desktop app. Regular ChatGPT on the web can run the files without installing the plugin.
 
 ## Use in regular ChatGPT
 
@@ -12,7 +12,7 @@ A guided workflow by Jason G. Karlin for modeling a master's thesis or doctoral 
 ### Connect the research and saving tools
 
 - **Research:** Enable web search and connect [Consensus](https://chatgpt.com/plugins/plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4) and [SciSpace](https://chatgpt.com/plugins/plugin_asdk_app_69439d715a7c8191aed9e2f6649e105f) separately. Actual app availability and limits depend on the account, model, and workspace. Check that both can return results in the chat; a listing or icon is not enough.
-- **Section 2:** Each approved term is searched separately in all three channels. Five terms means at least 15 traceable searches. The workflow also requires relevant local-language searches, backward and forward citation checks, and source verification. Paid citation-graph features are not required; the workflow uses original reference lists and accessible citing-work indexes. Only documented, completed searches count toward approval. It reports missing searches and stops before drafting if a requirement is unmet. Section 9 consolidates verified references.
+- **Section 2:** Each approved term is searched separately in all three channels. Five terms means at least 15 traceable searches. The workflow also requires relevant local-language searches, backward and forward citation checks, and source verification. Paid citation-graph features are not required; the workflow uses original reference lists and accessible citing-work indexes. Only documented, completed searches count toward approval. In chat, expect a single coverage line rather than raw search or code output. It reports missing searches and stops before drafting if a requirement is unmet. Section 9 consolidates verified references.
 - **Saving:** For automatic appends, connect [Google Drive](https://chatgpt.com/plugins/plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7) with Google Docs write access. One private Google Doc receives each approved section and the outline. Automatic formatting requires the appropriate Docs actions. If you prefer Word or don't have Drive write access, choose manual saving in the chat and paste each approved section into the same working document. Manual saving does not bypass the research requirements.
 
 ## Install the marketplace plugin
@@ -21,7 +21,7 @@ In the ChatGPT desktop app, add or refresh `JGKarlin/plugins-and-workflows` on `
 
 ## Import the plugin ZIP where supported
 
-Download [Research Proposal Modeling 1.1.1 ZIP](Research-Proposal-Modeling-1.1.1.zip). It contains the skill, Proposal Section Reference, and the ITASIA Style Guidelines PDF. In the **ChatGPT desktop app**, open **Plugins**. If your account or workspace offers a **plugin ZIP upload** option there, upload the ZIP without unzipping it. Do not look for this installation option in the web Plugins menu. Save the imported plugin, then enable or select it in a new chat. Upload access depends on your account or workspace permissions; see [OpenAI’s plugin controls](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins). If no upload entry is available, use the desktop marketplace or the two-file regular-chat route above. Attaching the ZIP to an ordinary conversation does not install a plugin.
+Download [Research Proposal Modeling 1.1.2 ZIP](Research-Proposal-Modeling-1.1.2.zip). It contains the skill, Proposal Section Reference, and the ITASIA Style Guidelines PDF. In the **ChatGPT desktop app**, open **Plugins**. If your account or workspace offers a **plugin ZIP upload** option there, upload the ZIP without unzipping it. Do not look for this installation option in the web Plugins menu. Save the imported plugin, then enable or select it in a new chat. Upload access depends on your account or workspace permissions; see [OpenAI’s plugin controls](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins). If no upload entry is available, use the desktop marketplace or the two-file regular-chat route above. Attaching the ZIP to an ordinary conversation does not install a plugin.
 
 ### Install in Claude
 
