@@ -1,6 +1,6 @@
 # Research Proposal Modeling
 
-A guided plugin by Jason G. Karlin for modeling a master’s thesis or doctoral dissertation proposal in the humanities and social sciences. Version **1.1.5** covers nine proposal sections and an annotated chapter outline.
+A guided plugin by Jason G. Karlin for modeling a master’s thesis or doctoral dissertation proposal in the humanities and social sciences. Version **1.1.6** covers nine proposal sections and an annotated chapter outline.
 
 <a id="install-the-marketplace-plugin"></a>
 
@@ -12,7 +12,7 @@ In the **ChatGPT desktop app**, follow the [shared marketplace setup](../../READ
 
 ## Install from the ZIP download
 
-Download the [Research Proposal Modeling plugin ZIP](Research-Proposal-Modeling-1.1.5.zip). In the **ChatGPT desktop app**, open **Plugins** and choose ZIP upload if your account or workspace offers it. Upload the ZIP without extracting it, save the imported plugin, and enable it. If ZIP upload isn’t available, use the marketplace instead.
+Download the [Research Proposal Modeling plugin ZIP](Research-Proposal-Modeling-1.1.6.zip). In the **ChatGPT desktop app**, open **Plugins** and choose ZIP upload if your account or workspace offers it. Upload the ZIP without extracting it, save the imported plugin, and enable it. If ZIP upload isn’t available, use the marketplace instead.
 
 Both installation methods use the **ChatGPT desktop app**, not ChatGPT on the web.
 
@@ -23,7 +23,7 @@ Open a new **Work** chat in the desktop app, type `@`, and select the installed 
 ### Connect the research and saving tools
 
 - **Research:** Enable web search and connect [Consensus](https://chatgpt.com/plugins/plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4) and [SciSpace](https://chatgpt.com/plugins/plugin_asdk_app_69439d715a7c8191aed9e2f6649e105f) if available. If a research app cannot return results, the workflow uses accessible scholarly sources instead.
-- **Section 2:** Choose Standard or Deeper before searching. Deeper takes longer and is not recommended on the free tier. The workflow checks and saves usable references as it finds them, without waiting for exhaustive coverage or citation chaining. Section 9 reopens that working list, including sources added later, without rerunning the literature search.
+- **Section 2:** Choose Standard or Deeper before searching. Deeper takes longer and is not recommended on the free tier. Standard is a focused pass. Deeper searches every approved keyword in each relevant research language and continues beyond the first usable bibliography, without a source cap. Both modes save verified records as they find them. Section 9 reopens that working list, including sources added later, without rerunning the literature search.
 - **Saving:** [Connect Google Drive](#set-up-google-drive-for-automatic-saving) for automatic appends, or choose manual saving. With Drive, the plugin also saves and verifies a private working reference list separate from the proposal. Without Drive, save that list separately when prompted and keep it available for Section 9.
 
 ### Set up Google Drive for automatic saving
