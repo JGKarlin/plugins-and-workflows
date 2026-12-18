@@ -1,5 +1,5 @@
 # Research Proposal Modeling — ChatGPT Workflow
-Version: 1.1.8
+Version: 1.1.9
 Author: Jason G. Karlin
 
 Use this file in a regular private ChatGPT conversation. It contains the full workflow and Proposal Section Reference. Attach the separate ITASIA Style Guidelines PDF to the same chat. The two texts below are the workflow and the authoritative section reference. Start by giving the name to use on the proposal.

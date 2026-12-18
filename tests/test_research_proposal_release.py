@@ -10,6 +10,16 @@ WORKFLOW = ROOT / 'workflows/research-proposal-modeling'
 
 
 class ResearchProposalReleaseTests(unittest.TestCase):
+    def test_both_starters_follow_name_first_onboarding(self):
+        manifest = json.loads((PLUGIN / 'plugin.json').read_text())
+        prompts = manifest['extensions']['com.openai']['interface']['defaultPrompt']
+        self.assertEqual(prompts, [
+            'Start the Research Proposal Modeling workflow. Ask me for my name first.'
+        ])
+        skill_prompt = (PLUGIN / 'skills/model-research-proposal/agents/openai.yaml').read_text()
+        self.assertIn('Ask me for my name first.', skill_prompt)
+        self.assertNotIn('define my research focus', skill_prompt)
+
     def test_current_download_matches_marketplace_plugin(self):
         version = json.loads((PLUGIN / 'plugin.json').read_text())['version']
         claude = json.loads((PLUGIN / '.claude-plugin/plugin.json').read_text())
