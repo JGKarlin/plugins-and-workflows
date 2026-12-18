@@ -1,4 +1,4 @@
-# ITASIA 201 proposal section reference
+# Proposal Section Reference
 
 Use the current section specification, plus the citation and integrity rules below. The workflow and Google Docs approval rules live in SKILL.md.
 
@@ -83,7 +83,7 @@ Follow ITASIA conventions for romanization, italics, macrons, and translation. R
 
 Distinguish readable chat drafting from final thesis formatting. For formal thesis preparation, consult the ITASIA templates and current submission instructions. The style guide specifies A4 portrait, 12-point Times, Times New Roman, or Garamond, and double-spaced thesis body text with paragraph indentation and no added space between paragraphs. Blank lines in chat are for readability only. In Word or Google Docs, apply the ITASIA Style Guidelines to the final document: double line spacing, zero extra space before or after body paragraphs, and a true first-line indent of about 0.5 inch (12.7 mm) except immediately after a heading or subheading. Do not use blank lines, tabs, or leading spaces as substitutes for paragraph formatting. Check the saved .docx.
 
-Treat generated prose as instructor-authorized modeling for this assignment. Students verify evidence, cite original scholarship, and write their own final literature review essay and thesis or dissertation. Verify claims and quotations against the originals. Attribute images and label AI-generated artwork when applicable. Reference original data for generated tables, graphs, or charts. Handle confidential information outside the shared Project.
+Treat generated prose as research-design modeling, not as the student’s own work or proof of instructor approval. Students verify evidence, cite original scholarship, and write their own final literature review and thesis or dissertation. Verify claims and quotations against the originals. Attribute images and label AI-generated artwork when applicable. Reference original data for generated tables, graphs, or charts. Keep confidential information out of the workflow.
 
 ## After all nine sections are approved — append the chapter outline
 

@@ -47,7 +47,7 @@ If you already added the repo, use the **Marketplace** tab in the desktop Plugin
 | --- | --- | --- |
 | Survey Designer | [Survey Designer 1.0.1 ZIP](https://github.com/JGKarlin/plugins-and-workflows/releases/download/survey-designer-v1.0.1/Survey-Designer-1.0.1.zip) | [Survey Designer guide](docs/survey-designer.md#install-from-the-zip-download) |
 | ITASIA Style Guidelines | [ITASIA Style Guidelines 1.0.0 ZIP](https://github.com/JGKarlin/plugins-and-workflows/releases/download/itasia-style-guidelines-v1.0.0/ITASIA-Style-Guidelines-1.0.0.zip) | [Style Guidelines guide](plugins/itasia-style-guidelines/README.md#install-from-the-zip-download) |
-| Research Proposal Modeling | [Research Proposal Modeling 1.1.4 ZIP](https://github.com/JGKarlin/plugins-and-workflows/raw/main/workflows/research-proposal-modeling/Research-Proposal-Modeling-1.1.4.zip) | [Proposal workflow guide](workflows/research-proposal-modeling/README.md#install-from-the-zip-download) |
+| Research Proposal Modeling | [Research Proposal Modeling 1.1.5 ZIP](https://github.com/JGKarlin/plugins-and-workflows/raw/main/workflows/research-proposal-modeling/Research-Proposal-Modeling-1.1.5.zip) | [Proposal workflow guide](workflows/research-proposal-modeling/README.md#install-from-the-zip-download) |
 
 In the **ChatGPT desktop app**, open **Plugins** and choose the ZIP upload option if your account or workspace offers it. Upload the selected archive without unzipping, save the imported plugin, and select or enable it in a new chat. If ZIP upload is missing or disabled, use the recommended desktop marketplace instead of looking for ZIP import on the web. See [OpenAI’s plugin permissions guide](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors#choose-what-members-can-do-with-plugins). Attaching a ZIP to an ordinary chat does not install it.
 
@@ -71,7 +71,7 @@ Find both plugins in Education or search for them by name.
 
 <a href="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg"><img src="https://itasia.jgkarlin.chatgpt.site/assignment-guides/chatgpt-plugins-directory.svg" alt="SciSpace and Consensus circled in the Education plugin directory" width="540"></a>
 
-Open [SciSpace](https://chatgpt.com/plugins/plugin_asdk_app_69439d715a7c8191aed9e2f6649e105f) and [Consensus](https://chatgpt.com/plugins/plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4). Select **Install plugin** on each listing and complete its connection prompts. The workflow uses both services alongside web search to find and cross-check scholarship for the literature review and bibliography. If a required search is unavailable, the workflow reports the missing coverage and pauses before drafting the literature review.
+Open [SciSpace](https://chatgpt.com/plugins/plugin_asdk_app_69439d715a7c8191aed9e2f6649e105f) and [Consensus](https://chatgpt.com/plugins/plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4). Select **Install plugin** on each listing and complete its connection prompts. These services help find scholarship for Section 2 when available. The workflow falls back to accessible scholarly sources and saves checked references as it goes. Section 9 reuses the saved references.
 
 See the [Research Proposal Modeling guide](workflows/research-proposal-modeling/README.md#set-up-google-drive-for-automatic-saving) for optional Google Drive setup.
 
