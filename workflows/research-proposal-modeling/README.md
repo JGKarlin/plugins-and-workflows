@@ -1,6 +1,6 @@
 # Research Proposal Modeling
 
-A guided plugin by Jason G. Karlin for modeling a master’s thesis or doctoral dissertation proposal in the humanities and social sciences. Version **1.1.7** covers nine proposal sections and an annotated chapter outline.
+A guided plugin by Jason G. Karlin for modeling a master’s thesis or doctoral dissertation proposal in the humanities and social sciences. Version **1.1.8** covers nine proposal sections and an annotated chapter outline.
 
 <a id="install-the-marketplace-plugin"></a>
 
@@ -12,7 +12,7 @@ In the **ChatGPT desktop app**, follow the [shared marketplace setup](../../READ
 
 ## Install from the ZIP download
 
-Download the [Research Proposal Modeling plugin ZIP](Research-Proposal-Modeling-1.1.7.zip). In the **ChatGPT desktop app**, open **Plugins** and choose ZIP upload if your account or workspace offers it. Upload the ZIP without extracting it, save the imported plugin, and enable it. If ZIP upload isn’t available, use the marketplace instead.
+Download the [Research Proposal Modeling plugin ZIP](Research-Proposal-Modeling-1.1.8.zip). In the **ChatGPT desktop app**, open **Plugins** and choose ZIP upload if your account or workspace offers it. Upload the ZIP without extracting it, save the imported plugin, and enable it. If ZIP upload isn’t available, use the marketplace instead.
 
 Both installation methods use the **ChatGPT desktop app**, not ChatGPT on the web.
 

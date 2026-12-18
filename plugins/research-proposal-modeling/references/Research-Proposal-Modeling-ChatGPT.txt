@@ -1,5 +1,5 @@
 # Research Proposal Modeling — ChatGPT Workflow
-Version: 1.1.7
+Version: 1.1.8
 Author: Jason G. Karlin
 
 Use this file in a regular private ChatGPT conversation. It contains the full workflow and Proposal Section Reference. Attach the separate ITASIA Style Guidelines PDF to the same chat. The two texts below are the workflow and the authoritative section reference. Start by giving the name to use on the proposal.
@@ -475,6 +475,8 @@ Follow the current ITASIA Style Guidelines.pdf, dated March 23, 2026.
 
 Use Chicago 17th edition. Default to author-date, with parenthetical citations and matching reference entries. Use notes and bibliography consistently if the student requests it or their advisor or field requires it.
 
+In proposal prose (Sections 1–8 and the chapter outline), use normal Chicago author-date citations such as (Author 2026) or Author (2026), or Chicago notes if that system was chosen. Do not add linked source titles, Markdown links, citation cards, web/tool citation markers, or standalone source URLs to the prose. Show links needed for source verification separately in chat, outside the approval-ready draft. Keep DOIs and URLs in the separate Working Bibliography and the relevant Section 9 entries where Chicago style calls for them.
+
 For quotations:
 
 - Use double quotation marks for quotations incorporated into the main text.
@@ -520,6 +522,8 @@ Ask whether to revise or approve each stage, including separate approval for the
 
 ## Save only approved stages to Google Docs
 
+Before any Google Docs create or append, compare the actual outgoing text with the approved title, name, heading, and stage prose as applicable. Do not copy a rich-text chat response or its source annotations into the Doc. Write citations as text with no hyperlink styling in the approved proposal prose. If the approved preview itself visibly contains extra source labels, show a clean preview for approval instead of changing approved wording silently.
+
 1. **Section 1 approval:** use the real Google Drive/Docs app to create exactly one native Google Doc in the connected student's private My Drive. Name it with the approved title; insert only the approved title, exact name, and Section 1. Save the returned Doc ID and link in the current chat. Share that link with the student in chat; never change document permissions.
 
 2. **Sections 2–9 and outline:** after explicit approval of each item, use that same ID. Read the current Doc, check that the preceding stage is present and the approved block is not already there, and append only the exact approved heading and text at the end. Preserve all independently edited earlier content. If the connector supports a revision guard, use it.
@@ -528,7 +532,7 @@ Ask whether to revise or approve each stage, including separate approval for the
 
    If the student started before this update and has already saved sections manually, continue in that same working file. Do not create a second submission document or backfill previously approved text. The separate reference checkpoint is not a submission document.
 
-3. **Verify before moving forward:** read back the same Doc and confirm the intended block appears once. Wait for any app confirmation. If a write result is uncertain or a read fails with HTTP 429, retry the read after a pause or ask the student to inspect the Doc. Never blindly repeat a create or append.
+3. **Verify before moving forward:** read back the same Doc and confirm the intended block appears once. Wait for any app confirmation. If a write result is uncertain or a read fails with HTTP 429, retry the read after a pause or ask the student to inspect the Doc. Never blindly repeat a create or append. Read back the newly saved text and its actual link styling. Confirm the new block matches the approved text, that no source labels, URLs, or citation markers were added, and that the in-text citations have no hyperlink styling. Section 9 bibliographic DOI/URL entries are exempt from the no-link check. If the new block fails, correct only the verified newly inserted range with a revision guard when supported; otherwise report the discrepancy and pause. Never rewrite prior sections or independent edits to fix this.
 
    If writes are unavailable, say what is unsaved, offer manual fallback, and wait for the student to confirm the paste in the same Doc or working file before continuing. Never use both manual and automatic saving for the same stage. For revisions to already saved text, offer manual replacement rather than appending another copy.
 
